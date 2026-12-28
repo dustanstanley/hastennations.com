@@ -60,8 +60,9 @@ a:hover { text-decoration-thickness: 4px; }
 /* Name at the top */
 .name { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.6rem; min-height: 2.75rem; }
 .name strong { font-weight: 700; }
-.name span { color: var(--grey); }
-.name a { display: inline-block; padding-block: 0.5rem; }
+.name > span, .name a span { padding-left: 0.6rem; border-left: 2px solid var(--grey); color: var(--grey); line-height: 1.1; }
+.name a { display: inline-flex; align-items: center; gap: 0.6rem; padding-block: 0.5rem; text-decoration: none; }
+.name a:hover { text-decoration: underline; }
 
 /* Dark mode toggle, added by theme.js: a sun and a moon, with a knob that slides under one of them */
 .switch { -webkit-appearance: none; appearance: none; display: inline-flex; align-items: center; min-height: 2.75rem; margin: 0 0 0 auto; padding: 0; border: 0; border-radius: 0; background: none; font: inherit; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
