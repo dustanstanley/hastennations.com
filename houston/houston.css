@@ -106,3 +106,5 @@ section > h2 { font-size: 1.375rem; }
 
 footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); color: var(--grey); font-size: 1.125rem; }
 footer a { padding-block: 0.6rem; }
+.social { display: flex; flex-wrap: wrap; gap: 0 1.1rem; font-size: 1rem; margin-top: 0.75rem; padding: 0; list-style: none; }
+.social a { display: inline-block; }
