@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" fill="var(--ink, #141210)" role="img" aria-labelledby="gather-title">
+  <title id="gather-title">A long table set with bowls, empty chairs waiting under a warm lamp</title>
+  <defs>
+    <path id="gather-chair" d="M0 206h84v238H73v-82H11v82H0zM11 224v16h62v-16zM11 256v90h62v-90z" fill-rule="evenodd"/>
+    <path id="gather-bowl" d="M0 262h56c0 15-8 24-18 27v7H18v-7c-10-3-18-12-18-27z"/>
+    <path id="gather-end" d="M36 190h12v150h74v104h-12v-90H48v90H36z"/>
+  </defs>
+  <path fill="var(--clay, #a8743f)" d="M446 118h68L700 296H260z"/>
+  <path d="M476 0h8v70h16l22 50H438l22-50h16z"/>
+  <path fill="var(--paper, #e9e8e1)" d="M458 126h44a22 22 0 0 1-44 0z"/>
+  <use href="#gather-chair" x="173"/>
+  <use href="#gather-chair" x="333"/>
+  <use href="#gather-chair" x="543"/>
+  <use href="#gather-chair" x="703"/>
+  <use href="#gather-bowl" x="267"/>
+  <use href="#gather-bowl" x="452"/>
+  <use href="#gather-bowl" x="637"/>
+  <path fill="none" stroke="var(--paper, #e9e8e1)" stroke-width="6" d="M470 252c-9-10 9-20 0-30M490 252c-9-10 9-20 0-30"/>
+  <path d="M130 296h700v24h-10v124h-20V320H160v124h-20V320h-10z"/>
+  <use href="#gather-end"/>
+  <use href="#gather-end" transform="matrix(-1 0 0 1 960 0)"/>
+  <path d="M16 444h928v10H16z"/>
+</svg>

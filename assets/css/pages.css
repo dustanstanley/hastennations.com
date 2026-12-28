@@ -1,0 +1,199 @@
+/* Layouts that belong to one page or one section. */
+
+/* Home: the opening ---------------------------------------------------------- */
+.opening { position: relative; background: var(--ink); color: var(--paper); }
+.opening__stage { position: relative; isolation: isolate; display: grid; align-items: end; min-height: 100vh; min-height: 100svh; overflow: clip; }
+.opening__city, .opening__ridge, .opening__world, .opening__world-photo { position: absolute; inset: 0; }
+.opening__city, .opening__ridge, .opening__world { z-index: -2; }
+.opening__city img, .opening__world img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.opening__city img { object-position: 45% 20%; filter: brightness(1.15) contrast(1.05); }
+.opening__world img { object-position: 55% 30%; filter: var(--film-color); }
+/* Two photos meet at a mountain ridge. --lift is moved by scrolling and --reach by
+   the mouse (motion.js): mouse up shows more Nepal, mouse down shows more Houston. */
+.opening__stage { --reach: var(--ridge-rest); }
+.opening__ridge { --lift: 0%; background: var(--clay); clip-path: polygon(0% calc(59.33% - var(--lift) - var(--reach)), 9% calc(48% - var(--lift) - var(--reach)), 17% calc(54.33% - var(--lift) - var(--reach)), 30% calc(33.33% - var(--lift) - var(--reach)), 39% calc(46% - var(--lift) - var(--reach)), 55% calc(17.33% - var(--lift) - var(--reach)), 66% calc(37.67% - var(--lift) - var(--reach)), 77% calc(27.33% - var(--lift) - var(--reach)), 88% calc(43.67% - var(--lift) - var(--reach)), 100% calc(34.33% - var(--lift) - var(--reach)), 100% 101%, 0% 101%); }
+.opening__world { --lift: 0%; clip-path: polygon(0% calc(62% - var(--lift) - var(--reach)), 9% calc(50% - var(--lift) - var(--reach)), 17% calc(57% - var(--lift) - var(--reach)), 30% calc(36% - var(--lift) - var(--reach)), 39% calc(48% - var(--lift) - var(--reach)), 55% calc(20% - var(--lift) - var(--reach)), 66% calc(41% - var(--lift) - var(--reach)), 77% calc(30% - var(--lift) - var(--reach)), 88% calc(47% - var(--lift) - var(--reach)), 100% calc(37% - var(--lift) - var(--reach)), 100% 101%, 0% 101%); }
+.opening__shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top, rgb(20 18 16 / 0.86) 0%, rgb(20 18 16 / 0.5) 45%, rgb(20 18 16 / 0) 85%);
+}
+.opening__shade::after { content: ""; position: absolute; inset: 0; background: var(--grain); mix-blend-mode: overlay; opacity: var(--grain-strength); }
+.opening__text { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: clamp(1.75rem, 5svh, 3.5rem); }
+.opening h1 { font-size: var(--size-opening); line-height: 1; letter-spacing: -0.02em; text-shadow: 0.035em 0.025em 0 var(--clay); }
+.opening__line { display: block; white-space: nowrap; }
+.opening__line small, .opening__line b { display: block; font-weight: 400; }
+.opening__line small { font-size: 0.4em; line-height: 1.05; letter-spacing: 0; }
+.opening__line b { font-size: 1.2em; line-height: 1; }
+.opening__below { display: grid; gap: 1.25rem; margin-top: clamp(1rem, 3svh, 2rem); }
+.opening__below .actions { margin-top: 0; }
+.opening__below .lead { font-size: clamp(1.0625rem, 0.95rem + 0.6vw, 1.5rem); }
+@media (min-width: 60rem) { .opening__below { grid-template-columns: 1fr auto; align-items: end; gap: 3rem; } }
+
+/* Home: one sentence and lots of room -------------------------------------------- */
+.statement { padding-block: clamp(6rem, 15vw, 13rem); }
+.statement p { max-width: 21ch; font-family: var(--font-display); font-size: clamp(2rem, 1rem + 4.6vw, 5.75rem); line-height: 1.04; letter-spacing: -0.015em; text-wrap: balance; }
+
+.statement--mission { padding-block: 0 clamp(4rem, 9vw, 8rem); }
+.statement--mission h2 { margin-bottom: 1.25rem; padding-top: 1rem; border-top: var(--line) solid var(--ink); font-family: var(--font-text); font-size: var(--size-body); font-weight: 700; letter-spacing: 0; }
+.statement--mission p { max-width: 24ch; font-size: clamp(1.8rem, 1rem + 3.6vw, 4.5rem); }
+
+.statement .split { margin-top: var(--space-4); }
+.statement .split p { max-width: none; font-family: var(--font-text); font-size: var(--size-lead); line-height: 1.4; letter-spacing: 0; text-wrap: pretty; }
+
+.nepal__text.section { padding-top: var(--space-5); }
+.wide-photo img { aspect-ratio: 4 / 3; }
+@media (min-width: 48rem) { .wide-photo img { aspect-ratio: 21 / 10; } }
+
+/* Surrender, Serve, Seek, Send: four prints in a stack ------------------------------ */
+.stack { position: relative; background: var(--paper-dark); }
+.stack__prints { display: grid; gap: 1.5rem; margin: 0; padding: 0 var(--gutter) var(--space-5); }
+.print {
+  container-type: inline-size;
+  min-height: 34rem;
+  border: var(--line) solid var(--ink);
+  background: var(--paper);
+}
+.print--ink { background: var(--ink); color: var(--paper); }
+.print--green { background: var(--green); color: var(--paper); }
+.print__inner {
+  display: grid;
+  grid-template: "photo" minmax(9rem, 1fr) "text" auto "word" auto / minmax(0, 1fr);
+  gap: 1.25rem;
+  height: 100%;
+  min-height: inherit;
+  padding: clamp(1rem, 2.4cqi, 2.25rem);
+}
+.scroll-on .print__inner { min-height: 0; }
+.print h3 { grid-area: word; font-size: min(var(--w), 27svh); line-height: 0.9; letter-spacing: -0.025em; white-space: nowrap; }
+.print p { grid-area: text; max-width: 32ch; font-size: clamp(1.125rem, 1rem + 1cqi, 1.875rem); font-weight: 550; line-height: 1.35; }
+.print .photo__frame { grid-area: photo; min-height: 0; }
+.print .photo__frame img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.print:nth-child(1) { --w: 13cqi; }
+.print:nth-child(2) { --w: 20cqi; }
+.print:nth-child(3) { --w: 23cqi; }
+.print:nth-child(4) { --w: 23cqi; }
+.stack-intro { padding-block: var(--space-6) var(--space-4); }
+.stack-intro .lead { margin-top: var(--space-3); }
+/* Emblems: the text wraps around them on phones; on wide prints they sit under it */
+.print__text { display: flow-root; grid-area: text; min-width: 0; min-height: 0; }
+.print__emblem {
+  float: right;
+  width: clamp(4.5rem, 24cqi, 6rem);
+  height: auto;
+  margin-left: 0.75rem;
+  shape-outside: circle(50%);
+  shape-margin: 0.6rem;
+}
+.print--green .print__emblem { --accent: var(--sand); }
+.print--ink .print__emblem { --accent: var(--clay); }
+@container (max-width: 45.99rem) { .print__inner { gap: 0.875rem; } }
+@container (min-width: 46rem) {
+  .print__inner { grid-template: "text photo" minmax(12rem, 1fr) "word word" auto / minmax(0, 1fr) minmax(0, 1.4fr); gap: 2rem; }
+  .print__text { display: flex; flex-direction: column; gap: 1rem; }
+  .print__text p { flex: none; }
+  .print__emblem { float: none; order: 2; flex: 0 1 9.375rem; align-self: flex-start; width: auto; min-height: 0; aspect-ratio: 1; margin: auto 0 0; }
+}
+/* No room to spare: the photo and words come first */
+@media (max-height: 39.99rem) { .print__emblem { display: none; } }
+@media (max-height: 42.99rem) {
+  @container (min-width: 46rem) { .print__emblem { display: none; } }
+}
+
+/* Mission Team: the globe */
+.sent { align-items: center; }
+.sent .copy { margin-top: var(--space-3); }
+.sent__art { width: min(100%, clamp(16rem, 34vw, 30rem)); }
+@media (min-width: 60rem) { .sent__art { justify-self: end; } }
+
+/* Home: people -------------------------------------------------------------------- */
+.people__photo img { aspect-ratio: 4 / 5; object-position: 50% 30%; }
+.people .copy { margin-top: var(--space-3); }
+@media (min-width: 60rem) {
+  .people .split > :first-child { grid-column: 1 / span 5; }
+  .people .split > :last-child { grid-column: 7 / span 6; align-self: center; }
+}
+
+/* Stories page -------------------------------------------------------------------------- */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem 3rem; margin-bottom: var(--space-3); padding-block: 0.9rem; border-block: var(--line) solid var(--ink); }
+.filters fieldset { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.filters legend { float: left; padding: 0; color: var(--soft); }
+.filters button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: linear-gradient(var(--brown), var(--brown)) 0 calc(100% - 0.3rem) / 0 var(--line) no-repeat;
+  font-size: 1.125rem;
+  font-weight: 700;
+  transition: background-size var(--fast) var(--ease);
+}
+.filters button:hover, .filters button[aria-pressed="true"] { background-size: 100% var(--line); }
+.filters button[aria-pressed="true"] { color: var(--brown); }
+.filters__count { margin-bottom: var(--space-4); color: var(--soft); }
+
+/* What we do ---------------------------------------------------------------------------- */
+.work-block h2 { max-width: 13ch; }
+.work-block .copy, .work-block .rows { margin-top: var(--space-3); }
+.photo-pair { display: grid; gap: var(--space-3); margin-top: var(--space-5); }
+.photo-pair img { aspect-ratio: 3 / 2; }
+.photo-pair-single { margin-top: var(--space-5); }
+@media (min-width: 48rem) {
+  .photo-pair { grid-template-columns: 1.6fr 1fr; align-items: start; }
+  .photo-pair .photo:last-child img { aspect-ratio: 15 / 16; }
+}
+.phases { display: grid; gap: var(--space-4); margin-top: var(--space-5); padding-top: var(--space-3); border-top: var(--line) solid currentColor; }
+.phases dt { font-family: var(--font-display); font-size: var(--size-h3); line-height: 1.15; }
+.phases dd { margin-top: 0.5rem; max-width: 30rem; }
+@media (min-width: 48rem) { .phases { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* About ------------------------------------------------------------------------------------ */
+.years { margin-top: var(--space-5); border-top: var(--line) solid var(--ink); }
+.years li { display: grid; gap: 0.75rem 2rem; padding-block: var(--space-4); border-bottom: var(--line) solid var(--ink); }
+.years__year { font-family: var(--font-display); font-size: clamp(3.5rem, 10vw, 8.5rem); line-height: 0.95; letter-spacing: -0.03em; color: var(--green); }
+.years p { margin-top: 0.75rem; }
+@media (min-width: 60rem) { .years li { grid-template-columns: 1fr 1fr; align-items: end; } }
+
+.team { display: grid; gap: var(--space-4) var(--space-3); margin-top: var(--space-4); }
+.team img { aspect-ratio: 1; object-position: 50% 20%; }
+.team h3 { margin-top: 1.1rem; }
+.team__links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.team__also { margin-top: var(--space-4); padding-top: var(--space-3); border-top: var(--line) solid var(--ink); }
+@media (min-width: 40rem) { .team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Beliefs ------------------------------------------------------------------------------------- */
+.belief { display: grid; gap: 1.25rem 3rem; padding-block: var(--space-5); border-top: var(--line) solid var(--ink); }
+.belief h2 { font-size: clamp(1.75rem, 1.2rem + 1.9vw, 3rem); }
+.belief h3 { margin-top: 2rem; margin-bottom: 0.5rem; }
+.belief__verse { margin-top: 1.5rem; padding-left: 1.25rem; border-left: var(--line) solid var(--brown); font-family: var(--font-read); }
+.belief__verse cite, .belief__more { font-size: var(--size-small); }
+.belief__verse cite { display: block; margin-top: 0.35rem; font-family: var(--font-text); font-style: normal; font-weight: 700; }
+.belief__more { margin-top: 1rem; color: var(--soft); }
+@media (min-width: 60rem) {
+  .belief { grid-template-columns: 5fr 7fr; }
+  .belief h2 { position: sticky; top: calc(var(--header-h) + 2rem); align-self: start; }
+}
+
+/* Give ------------------------------------------------------------------------------------------ */
+.ways { display: grid; }
+.way { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); padding: var(--space-5) var(--gutter); }
+.way h2 { max-width: 12ch; font-size: clamp(1.85rem, 1.2rem + 2.3vw, 3.5rem); }
+.way .copy { flex: 1; }
+@media (min-width: 60rem) { .ways { grid-template-columns: 1fr 1fr; } }
+
+.faq { margin-top: var(--space-4); }
+.faq > div { display: grid; gap: 0.75rem 3rem; padding-block: var(--space-3); border-top: var(--line) solid var(--ink); }
+@media (min-width: 60rem) { .faq > div { grid-template-columns: 5fr 7fr; } }
+
+/* Events ----------------------------------------------------------------------------------------- */
+.event { display: grid; gap: 1rem 3rem; padding-block: var(--space-4); border-top: var(--line) solid var(--ink); }
+.event__date { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1; color: var(--green); }
+.event__details { margin-top: 0.5rem; font-weight: 700; }
+.event__text { margin-top: 1rem; max-width: var(--measure); }
+.event .button { margin-top: 1.25rem; }
+@media (min-width: 60rem) { .event { grid-template-columns: 5fr 7fr; } }
+.no-events { padding-block: var(--space-4) var(--space-6); }
+.no-events .copy { margin-top: var(--space-3); }
+/* On phones the end chairs are cropped off so the table stays big enough to read */
+.no-events__art { width: min(100%, 60rem); margin: var(--space-5) auto 0; aspect-ratio: 718 / 480; object-fit: cover; }
+@media (min-width: 40rem) { .no-events__art { aspect-ratio: 2 / 1; } }

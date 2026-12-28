@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="currentColor" aria-hidden="true">
+  <circle cx="120" cy="120" r="108" fill="none" stroke="currentColor" stroke-width="10"/>
+  <path fill="var(--accent, #80502a)" d="M108 40l25-2-1 31 34-2 1 25-35 1 2 72h-28l2-71-34 1-1-24 35-2z"/>
+  <path d="M24 170 74 150 116 141 163 149 216 170A108 108 0 0 1 24 170z"/>
+</svg>

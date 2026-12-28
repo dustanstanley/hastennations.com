@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" fill="none" role="img" aria-labelledby="sent-title">
+  <title id="sent-title">A globe with green arrows sweeping outward from Houston</title>
+  <defs>
+    <clipPath id="sent-globe"><circle cx="320" cy="330" r="220"/></clipPath>
+    <path id="sent-arcs" d="M225 220C270 90 400 20 520 40M225 220C340 110 500 110 606 190M225 220C360 190 520 260 604 400M225 220C330 270 440 420 480 598M225 220C240 330 210 470 130 590M225 220C170 180 100 180 36 230"/>
+  </defs>
+  <circle cx="320" cy="330" r="220" fill="var(--paper, #e9e8e1)"/>
+  <g stroke="var(--ink, #141210)" stroke-width="6">
+    <path d="M320 110V550M100 330H540M129.500 220H510.500M129.500 440H510.500M210 139.500H430M210 520.500H430"/>
+    <ellipse cx="320" cy="330" rx="110" ry="220"/>
+    <ellipse cx="320" cy="330" rx="190.500" ry="220"/>
+  </g>
+  <use href="#sent-arcs" clip-path="url(#sent-globe)" stroke="var(--paper, #e9e8e1)" stroke-width="26"/>
+  <circle cx="320" cy="330" r="220" stroke="var(--ink, #141210)" stroke-width="16"/>
+  <g stroke="var(--green, #46542f)" stroke-width="12">
+    <use href="#sent-arcs"/>
+    <path d="M506 20.400 520 40 500.400 54M602.700 166.200 606 190 582.200 193.300M609.800 376.700 604 400 580.700 394.200M492.900 577.700 480 598 459.700 585.100M153.600 585.300 130 590 125.300 566.400M59.900 232.900 36 230 38.900 206.100"/>
+  </g>
+  <circle cx="225" cy="220" r="30" fill="var(--paper, #e9e8e1)"/>
+  <circle cx="225" cy="220" r="19" fill="var(--green, #46542f)"/>
+</svg>

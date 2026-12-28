@@ -1,0 +1,115 @@
+/* ==========================================================================
+   MOVEMENT
+   Everything here is an extra. Without it, every page is complete and readable.
+   It is switched off for visitors who ask their device for less motion.
+
+   1. The opening: a mountain ridge between Houston and Nepal follows the mouse,
+      then rises as you scroll
+   2. Photos develop from ink to color as they scroll in
+   3. Four prints slide off a stack: Surrender, Serve, Seek, Send
+   4. A rubber stamp lands at the foot of every page
+
+   Modern browsers run 1 to 3 from the scroll position directly. Other browsers
+   use the same keyframes, moved along by motion.js, which sets a number called
+   --p (0 at the start, 1 at the end) on each section.
+   ========================================================================== */
+
+@property --lift { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+@keyframes ridge-photo { 0% { --lift: 0%; } 85%, 100% { --lift: 112%; } }
+@keyframes ridge-line { 0% { --lift: 0%; } 82%, 100% { --lift: 112%; } }
+@keyframes world-arrive { from { transform: scale(1.12); } to { transform: none; } }
+@keyframes develop { from { opacity: 1; } to { opacity: 0; } }
+@keyframes print-1 { 0%, 10% { transform: rotate(-1.4deg); } 32%, 100% { transform: translate(-112vw, -5%) rotate(-11deg); } }
+@keyframes print-2 { 0%, 38% { transform: rotate(1.1deg); } 60%, 100% { transform: translate(112vw, -5%) rotate(11deg); } }
+@keyframes print-3 { 0%, 66% { transform: rotate(-0.7deg); } 88%, 100% { transform: translate(-112vw, -5%) rotate(-11deg); } }
+/* An emblem lands as the print above it slides away */
+@keyframes emblem-2 { 0%, 23% { opacity: 0; transform: rotate(-22deg) scale(1.35); } 31%, 100% { opacity: 1; transform: none; } }
+@keyframes emblem-3 { 0%, 51% { opacity: 0; transform: rotate(22deg) scale(1.35); } 59%, 100% { opacity: 1; transform: none; } }
+@keyframes emblem-4 { 0%, 79% { opacity: 0; transform: rotate(-22deg) scale(1.35); } 87%, 100% { opacity: 1; transform: none; } }
+@keyframes grow-x { from { transform: scaleX(0); } to { transform: none; } }
+@keyframes stamp-lands {
+  0% { opacity: 0; transform: rotate(calc(var(--turn, -4deg) + 7deg)) scale(1.9); }
+  55% { opacity: 1; transform: rotate(var(--turn, -4deg)) scale(0.97); }
+  100% { opacity: 1; transform: rotate(var(--turn, -4deg)) scale(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* Pages melt into each other, and a story's photo travels with you */
+  @view-transition { navigation: auto; }
+  ::view-transition-group(*) { animation-duration: 420ms; animation-timing-function: cubic-bezier(0.2, 0.7, 0.1, 1); }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 220ms; }
+  csi-include[src$="header.html"] { view-transition-name: site-header; }
+  ::view-transition-group(site-header) { z-index: 10; }
+
+  /* The stamp */
+  .stamp.is-waiting { opacity: 0; }
+  .stamp.is-landing { animation: stamp-lands 380ms cubic-bezier(0.5, 0, 0.2, 1) both; }
+
+  /* Shared set-up for the scroll-linked pieces */
+  .scroll-on [data-scrub] {
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-play-state: paused;
+    animation-delay: calc(var(--p, 0) * -1s);
+  }
+  .scroll-on .progress__bar { animation-name: grow-x; }
+
+  /* Photos developing, for browsers without scroll-driven animation */
+  .develop__ink { transition: opacity 1.5s 200ms ease-out; }
+  .is-in > .develop__ink { opacity: 0; }
+
+  /* Pinned sections need some height to work in, so short screens skip them */
+  @media (min-height: 34rem) {
+    .scroll-on .opening { height: 200svh; }
+    .scroll-on .opening__stage { position: sticky; top: 0; height: 100svh; }
+    .scroll-on .opening__ridge { animation-name: ridge-line; }
+    .scroll-on .opening__world { animation-name: ridge-photo; }
+    .scroll-on .opening__world-photo { animation-name: world-arrive; }
+
+    .scroll-on .stack { height: 420svh; }
+    .scroll-on .stack__stage { position: sticky; top: 0; height: 100svh; overflow: clip; }
+    .scroll-on .stack__prints { display: block; height: 100%; padding: 0; }
+    .scroll-on .print {
+      position: absolute;
+      top: calc(var(--header-h) + 1.75rem);
+      bottom: 1.75rem;
+      left: 50%;
+      width: min(100% - var(--gutter) * 2, var(--page));
+      min-height: 0;
+      margin-left: calc(min(100% - var(--gutter) * 2, var(--page)) / -2);
+      will-change: transform;
+    }
+    .scroll-on .print:nth-child(1) { z-index: 4; animation-name: print-1; }
+    .scroll-on .print:nth-child(2) { z-index: 3; animation-name: print-2; }
+    .scroll-on .print:nth-child(3) { z-index: 2; animation-name: print-3; }
+    .scroll-on .print:nth-child(4) { z-index: 1; }
+    .scroll-on .print:nth-child(2) .print__emblem { animation-name: emblem-2; }
+    .scroll-on .print:nth-child(3) .print__emblem { animation-name: emblem-3; }
+    .scroll-on .print:nth-child(4) .print__emblem { animation-name: emblem-4; }
+  }
+
+  /* Browsers with built-in scroll-driven animation */
+  @supports (animation-timeline: view()) and (animation-range: entry 0% exit 100%) {
+    .opening { view-timeline: --opening block; }
+    .stack { view-timeline: --stack block; }
+
+    .scroll-on [data-scrub] { animation-duration: auto; animation-play-state: running; animation-delay: 0s; }
+    .scroll-on .opening [data-scrub] { animation-timeline: --opening; animation-range: contain 0% contain 100%; }
+    .scroll-on .stack [data-scrub] { animation-timeline: --stack; animation-range: contain 0% contain 100%; }
+    .scroll-on .progress__bar { animation-timeline: scroll(root block); }
+
+    .photo__frame > .develop__ink {
+      transition: none;
+      animation: develop auto linear both;
+      animation-timeline: view(block);
+      animation-range: entry 45% cover 52%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

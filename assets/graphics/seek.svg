@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="currentColor" aria-hidden="true">
+  <circle cx="120" cy="120" r="108" fill="none" stroke="currentColor" stroke-width="10"/>
+  <path fill="none" stroke="currentColor" stroke-width="10" d="M92 82V64a28 28 0 0 1 56 0v18M88 98h64v72H88z"/>
+  <path d="M98 74h44l16 24H82zM76 170h88v22H76z"/>
+  <path fill="var(--accent, #80502a)" d="M120 108c12 14 18 24 18 34a18 18 0 0 1-36 0c0-10 6-20 18-34z"/>
+  <path fill="none" stroke="var(--accent, #80502a)" stroke-width="10" d="M36 134h30M42 88l26 14M42 180l26-14M204 134h-30M198 88l-26 14M198 180l-26-14"/>
+</svg>

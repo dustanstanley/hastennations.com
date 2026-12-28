@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+  <!-- Temporary preview: remove this line at launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Hasten Nations</title>
+  <meta name="description" content="Come meet Hasten Nations in person. Tell us how to reach you and we'll let you know about the next event.">
+  <link rel="canonical" href="https://hastennations.com/events/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hasten Nations">
+  <meta property="og:title" content="Events | Hasten Nations">
+  <meta property="og:description" content="Come be with us. Tell us how to reach you and we'll let you know what's next.">
+  <meta property="og:url" content="https://hastennations.com/events/">
+  <meta property="og:image" content="https://hastennations.com/assets/images/share-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HASTEN the love, hope, and faith of Jesus Christ to the suffering, lost, and unreached NATIONS.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#e9e8e1">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="../assets/js/csi.js"></script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/motion.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/stories.js" defer></script>
+  <script src="../assets/js/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the main part</a>
+  <csi-include src="includes/header.html"><noscript><nav class="nav-fallback" aria-label="Main"><a href="../">Home</a><a href="../give/">Give</a><a href="../events/">Events</a><a href="../mission-team/">Mission Team</a><a href="../work/">What we do</a><a href="../stories/">Stories</a><a href="../about/">About</a></nav></noscript></csi-include>
+
+  <main id="main" tabindex="-1">
+    <header class="page-head wrap">
+      <h1 class="misprint">Come be with us.</h1>
+      <p class="lead">Some things you can only get in the same room.</p>
+    </header>
+
+    <!-- Events from data/events.json show here -->
+    <section class="wrap" data-events hidden aria-labelledby="coming-up">
+      <h2 class="visually-hidden" id="coming-up">Coming up</h2>
+      <div data-event-list></div>
+    </section>
+
+    <!-- This shows only when there are no events coming up -->
+    <section class="no-events wrap" data-no-events aria-labelledby="none-yet">
+      <div class="split">
+        <h2 id="none-yet">Nothing on the calendar yet. Save us a spot on yours.</h2>
+        <div>
+          <p class="lead">Leave us your name and we'll tell you when the next one is set. New faces are our favorite kind.</p>
+          <p class="actions"><a class="button" href="https://hasten.churchcenter.com/people/forms/570973">Let me know what's next</a></p>
+        </div>
+      </div>
+      <img class="no-events__art" src="../assets/graphics/gather.svg" alt="A long table with bowls and empty chairs waiting under a lamp" width="960" height="480">
+    </section>
+
+    <figure class="photo wide-photo">
+      <div class="photo__frame" data-develop><img src="https://hstn.tv/-hastentv/wp-content/uploads/2025/09/DSC04337-CAM2-1024x684.jpg" alt="A crowd worshiping with hands raised in Ghana" width="1024" height="684" loading="lazy"></div>
+      <figcaption class="wrap">Worship at our Luke 10 School in Ghana, 2025.</figcaption>
+    </figure>
+
+    <section class="section wrap split" aria-labelledby="meanwhile">
+      <h2 id="meanwhile">In the meantime</h2>
+      <ul class="rows">
+        <li><a href="../stories/"><span class="rows__title">Read or watch a story</span><span class="rows__note">Letters, teaching and video from Houston and beyond.</span><svg class="rows__arrow" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M0 14h35M23 2l12 12-12 12"/></svg></a></li>
+        <li><a href="../mission-team/"><span class="rows__title">Look into the Mission Team</span><span class="rows__note">It's where we train.</span><svg class="rows__arrow" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M0 14h35M23 2l12 12-12 12"/></svg></a></li>
+        <li><a href="https://hasten.churchcenter.com/people/forms/1304479"><span class="rows__title">Get The Simple Gospel</span><span class="rows__note">A free digital book.</span><svg class="rows__arrow" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="5" aria-hidden="true"><path d="M0 14h35M23 2l12 12-12 12"/></svg></a></li>
+      </ul>
+    </section>
+
+    <csi-include src="includes/cta-give.html"></csi-include>
+  </main>
+
+  <csi-include src="includes/footer.html"><noscript><p class="wrap">Hasten Nations, PO Box 1600, McComb, MS 39649. (713) 714-7139</p></noscript></csi-include>
+</body>
+</html>

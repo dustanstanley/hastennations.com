@@ -1,0 +1,14 @@
+{
+  "_how_to_use": "Copy one event block into data/events.json, between the square brackets. Put a comma between events. Dates look like 2099-01-31. Past events hide themselves. Leave out any line you do not need except title and date.",
+  "events": [
+    {
+      "title": "Name of the event",
+      "date": "2099-01-31",
+      "time": "6:30 PM",
+      "place": "Name of the place, City",
+      "description": "One or two friendly sentences about what will happen.",
+      "link": "https://hasten.churchcenter.com/people/forms/570973",
+      "linkText": "Tell us you're coming"
+    }
+  ]
+}

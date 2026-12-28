@@ -1,0 +1,129 @@
+/* The two story layouts.
+   story--text is a printed dispatch. story--video is a projector in a dark room. */
+
+/* TEXT STORIES -------------------------------------------------------------------- */
+.progress { position: fixed; z-index: 51; top: calc(var(--header-h) - var(--line)); left: 0; right: 0; height: var(--line); pointer-events: none; }
+.progress__bar { display: block; height: 100%; background: var(--clay); transform: scaleX(0); transform-origin: 0 50%; }
+
+.dispatch-head { padding-block: clamp(2rem, 5vw, 4rem) var(--space-4); }
+.dispatch-head__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 2rem;
+  margin-bottom: var(--space-4);
+  padding-block: 0.7rem;
+  border-block: var(--line) solid var(--ink);
+  font-weight: 700;
+  font-size: var(--size-small);
+}
+.dispatch-head h1 { max-width: 16ch; padding-bottom: 0.08em; font-size: clamp(2.35rem, 1.3rem + 4.6vw, 6rem); }
+.dispatch-head .lead { margin-top: var(--space-3); }
+
+.dispatch-photo img { max-height: 86svh; aspect-ratio: 3 / 2; }
+.dispatch-photo figcaption { padding-inline: var(--gutter); }
+@media (min-width: 60rem) { .dispatch-photo img { aspect-ratio: 2 / 1; } }
+.dispatch-photo--portrait img { aspect-ratio: 1; object-position: 50% 22%; }
+@media (min-width: 60rem) {
+  .dispatch-photo--portrait { max-width: 46rem; margin-inline: auto; }
+  .dispatch-photo--portrait img { aspect-ratio: 1; }
+}
+
+/* For a story with no photo: a big word or number on green */
+.dispatch-type {
+  display: grid;
+  align-content: end;
+  min-height: min(62svh, 40rem);
+  padding: var(--gutter);
+  background: var(--green);
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: min(20vw, 20rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.prose { padding-block: var(--space-5) var(--space-6); font-family: var(--font-read); font-size: clamp(1.125rem, 1.06rem + 0.3vw, 1.3125rem); line-height: 1.68; }
+.prose > * { width: calc(100% - var(--gutter) * 2); max-width: 39rem; margin-inline: auto; }
+.prose > * + * { margin-top: 1.3em; }
+.prose > h2 { margin-top: 1.8em; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); line-height: 1.12; }
+.prose > h2 + * { margin-top: 0.7em; }
+
+.prose .opening-letter::first-letter {
+  float: left;
+  padding: 0.07em 0.12em 0 0;
+  color: var(--brown);
+  font-family: var(--font-read);
+  font-weight: 700;
+  font-size: 4.3em;
+  line-height: 0.8;
+}
+
+/* A line from the story, shown large */
+.prose .pull {
+  max-width: min(58rem, 100% - var(--gutter) * 2);
+  margin-block: 1.2em;
+  padding-block: 0.7em 0.75em;
+  border-block: var(--line) solid var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 1.1rem + 2.9vw, 3.75rem);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.prose .scripture { padding-left: 1.4rem; border-left: var(--line) solid var(--brown); }
+.prose .scripture cite { display: block; margin-top: 0.6rem; font-family: var(--font-text); font-style: normal; font-weight: 700; font-size: 0.85em; }
+
+.prose .photo { width: 100%; max-width: 74rem; margin-block: var(--space-5); padding-inline: var(--gutter); }
+.prose .photo figcaption { font-family: var(--font-text); }
+.prose .spoken { font-family: var(--font-text); font-weight: 750; font-size: 1.15em; line-height: 1.4; }
+
+/* VIDEO STORIES --------------------------------------------------------------------- */
+.story--video { background: var(--ink); }
+.story--video main { background: var(--ink); color: var(--paper); }
+.story--video main :focus-visible { outline-color: var(--paper); }
+
+/* The beam of light from the projector */
+.cinema__beam {
+  height: clamp(2.5rem, 7svh, 5rem);
+  background: linear-gradient(rgb(233 232 225 / 0.34), rgb(233 232 225 / 0.08));
+  clip-path: polygon(48.5% 0, 51.5% 0, 100% 100%, 0 100%);
+}
+.cinema__screen { width: min(100%, 100rem); margin-inline: auto; }
+@media (min-width: 60rem) { .cinema__screen { width: min(100% - var(--gutter) * 2, (100svh - var(--header-h) - 11rem) * 16 / 9); } }
+
+.player { position: relative; display: block; aspect-ratio: 16 / 9; overflow: clip; background: #000; }
+.cinema__screen .player { box-shadow: 0 0 9rem rgb(233 232 225 / 0.16); }
+.player img { width: 100%; height: 100%; object-fit: cover; filter: var(--film-bw); transition: filter 400ms; }
+.player:is(:hover, :focus-visible) img { filter: none; }
+.player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.player__button {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1.1rem, 2.5vw, 2rem);
+  background: var(--green);
+  color: var(--paper);
+  font-size: clamp(1.0625rem, 1rem + 0.6vw, 1.5rem);
+  font-weight: 700;
+}
+.player__button svg { width: 1.1em; }
+.player:hover .player__button { background: var(--green-dark); }
+
+.cinema__text { padding-block: var(--space-4) var(--space-6); }
+.cinema__text h1 { max-width: 20ch; font-size: clamp(1.95rem, 1.2rem + 2.8vw, 4.25rem); line-height: 1.04; }
+.cinema__meta { margin-bottom: 0.9rem; font-weight: 700; font-size: var(--size-small); color: var(--soft-on-ink); }
+.cinema__text .lead { margin-top: var(--space-3); }
+.cinema__notes { margin-top: var(--space-5); padding-top: var(--space-3); border-top: var(--line) solid var(--soft); }
+.cinema__notes h2 { font-size: var(--size-h3); }
+.cinema__notes .copy { margin-top: 0.75rem; }
+
+/* End of every story ------------------------------------------------------------------- */
+.story-end { padding-block: var(--space-5) var(--space-6); background: var(--paper-dark); }
+.story--video .story-end { background: var(--ink-2); }
+.story-end__share { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; margin-bottom: var(--space-5); padding-bottom: var(--space-4); border-bottom: var(--line) solid currentColor; }
+.story-end__share p { font-family: var(--font-display); font-size: var(--size-h3); line-height: 1.15; }
+.story-end h2 { margin-bottom: var(--space-4); }

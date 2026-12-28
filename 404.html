@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Hasten Nations</title>
+  <meta name="description" content="That page is not here. Head back home or read a story.">
+  <!-- This page can appear at any address, so its styles live right here. -->
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Bowlby+One&family=Libre+Franklin:wght@500;800&display=swap");
+    * { box-sizing: border-box; }
+    body { display: grid; align-content: space-between; gap: 3rem; min-height: 100vh; min-height: 100svh; margin: 0; padding: clamp(1.25rem, 5vw, 5rem); background: #46542f; color: #e9e8e1; font: 500 1.25rem/1.5 "Libre Franklin", Arial, sans-serif; }
+    h1 { max-width: 12ch; margin: 0; font: 400 clamp(2.75rem, 11vw, 9rem)/0.98 "Bowlby One", "Arial Black", sans-serif; letter-spacing: -0.015em; text-shadow: 0.035em 0.025em 0 #141210; }
+    p { max-width: 34ch; margin: 1.5rem 0 0; }
+    ul { display: flex; flex-wrap: wrap; gap: 0 2rem; margin: 0; padding: 1rem 0 0; border-top: 4px solid; list-style: none; }
+    a { display: inline-block; padding: 0.6rem 0; color: inherit; font-weight: 800; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+    a:hover { text-decoration-thickness: 4px; }
+    :focus-visible { outline: 4px solid #e9e8e1; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <p style="margin:0"><a href="https://hastennations.com/" data-to="">Hasten Nations</a></p>
+  <main>
+    <h1>This road washed out.</h1>
+    <p>The page you were after isn't here. Let's get you back on the main road.</p>
+  </main>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="https://hastennations.com/" data-to="">Home</a></li>
+      <li><a href="https://hastennations.com/give/" data-to="give/">Give</a></li>
+      <li><a href="https://hastennations.com/events/" data-to="events/">Events</a></li>
+      <li><a href="https://hastennations.com/mission-team/" data-to="mission-team/">Mission Team</a></li>
+      <li><a href="https://hastennations.com/stories/" data-to="stories/">Stories</a></li>
+    </ul>
+  </nav>
+  <script>
+    /* Works out the site's top folder: "/" on its own domain, or
+       "/repository-name/" on a github.io project address. */
+    (function () {
+      var first = location.pathname.split('/')[1] || '';
+      var pages = ['about', 'assets', 'beliefs', 'connect', 'events', 'give', 'mission-team', 'stories', 'work', '404.html'];
+      var isProject = /\.github\.io$/.test(location.hostname) && first && pages.indexOf(first) === -1;
+      var root = location.origin + '/' + (isProject ? first + '/' : '');
+      document.querySelectorAll('[data-to]').forEach(function (link) {
+        link.href = root + link.getAttribute('data-to');
+      });
+    }());
+  </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* ==========================================================================
+   DESIGN SETTINGS
+   Change a value here and it changes on every page.
+   ========================================================================== */
+
+/* Fonts. To change them, pick new ones at fonts.google.com, replace this line,
+   then update the three --font names below. */
+@import url("https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..700;1,400..700&family=Bowlby+One&family=Libre+Franklin:wght@400..800&display=swap");
+
+:root {
+  /* Color ---------------------------------------------------------------- */
+  --paper: #e9e8e1;        /* Unbleached off-white: the main background */
+  --paper-dark: #d3d1c7;   /* A shade darker, to set a section apart */
+  --ink: #141210;          /* Black */
+  --ink-2: #211e1b;        /* A shade lighter than black */
+  --green: #46542f;        /* Moss: buttons and big blocks. Off-white text is readable on it. */
+  --green-dark: #333e21;   /* Pressed moss */
+  --brown: #80502a;        /* Saddle brown: small touches on paper */
+  --clay: #a8743f;         /* Lighter brown: the mountain line, and touches on black or photos */
+  --sand: #d8b384;         /* Palest brown: touches on green */
+  --soft: #4b4742;         /* Quieter text on paper */
+  --soft-on-ink: #c4c0b6;  /* Quieter text on black */
+
+  /* Type ----------------------------------------------------------------- */
+  --font-display: "Bowlby One", "Arial Black", "Helvetica Neue", sans-serif;
+  --font-text: "Libre Franklin", "Franklin Gothic Book", Arial, sans-serif;
+  --font-read: "Bitter", Rockwell, Georgia, serif;   /* Long stories */
+
+  --size-small: 0.9375rem;
+  --size-body: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --size-lead: clamp(1.25rem, 1.12rem + 0.65vw, 1.6875rem);
+  --size-h3: clamp(1.25rem, 1.05rem + 0.9vw, 1.875rem);
+  --size-h2: clamp(1.95rem, 1.15rem + 3vw, 4.25rem);
+  --size-h1: clamp(2.5rem, 1.3rem + 5.2vw, 6.75rem);
+  --size-opening: min(8.6vw, 11.5svh);
+
+  /* Space ---------------------------------------------------------------- */
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: clamp(3rem, 6vw, 5rem);
+  --space-6: clamp(5rem, 10vw, 9rem);
+  --page: 90rem;           /* Widest the page content gets */
+  --measure: 38rem;        /* Widest a paragraph gets */
+  --header-h: 4.5rem;
+
+  /* Lines ---------------------------------------------------------------- */
+  --line: 4px;             /* Heavy rules, borders and buttons */
+
+  /* Photos: one roll of film --------------------------------------------- */
+  --film-color: saturate(0.78) contrast(1.08) sepia(0.14);
+  --film-ink: grayscale(1) contrast(1.55) brightness(1.02);
+  --film-bw: grayscale(1) contrast(1.18);
+  --grain-strength: 0.32;  /* 0 is none, 1 is heavy */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+
+  /* Worn ink on the biggest type: tiny specks where the ink missed --------- */
+  --wear: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 0 0 0 7.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
+  --misprint: 0.035em 0.025em 0 var(--brown);  /* Brown printed slightly off */
+
+  /* Motion --------------------------------------------------------------- */
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --fast: 160ms;
+
+  /* How high the opening's mountain ridge sits. Bigger = more Nepal, smaller = more Houston */
+  --ridge-rest: -18%;   /* Before the mouse moves, and on phones */
+  --ridge-top: 32%;     /* Mouse at the top of the screen */
+  --ridge-bottom: -46%; /* Mouse at the bottom */
+}

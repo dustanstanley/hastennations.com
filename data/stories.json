@@ -1,0 +1,68 @@
+{
+  "stories": [
+    {
+      "slug": "christmas-love-warmth-2026",
+      "type": "text",
+      "title": "Christmas Love & Warmth 2026: 70 Lives Reached in Nepal",
+      "summary": "Winter clothing and supplies for 40 widows and 30 orphaned children.",
+      "date": "2026-12-27",
+      "topic": "Nepal",
+      "image": "",
+      "cover": "70 lives",
+      "alt": ""
+    },
+    {
+      "slug": "what-does-john-1-mean",
+      "type": "video",
+      "title": "What Does John 1 Actually Mean? The Word, the Light, and Who Jesus Really Is",
+      "summary": "A video on the first chapter of John.",
+      "date": "2026-05-06",
+      "topic": "Faith",
+      "youtube": "5WI1eGTaqII",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "multiplication-in-ghana",
+      "type": "text",
+      "title": "Multiplication in Ghana, West Africa!",
+      "summary": "Our very first Luke 10 School: training in the mornings, worship at night and baptisms in the river.",
+      "date": "2025-09-19",
+      "topic": "The nations",
+      "image": "https://hstn.tv/-hastentv/wp-content/uploads/2025/09/DSC04337-CAM2-1024x684.jpg",
+      "alt": "A crowd worshiping with hands raised at the Luke 10 School in Ghana"
+    },
+    {
+      "slug": "what-is-the-great-commission",
+      "type": "text",
+      "title": "What Is the Great Commission?",
+      "summary": "Jesus left his followers one main job. Here is what it is and how to find your part.",
+      "date": "2024-09-30",
+      "topic": "Faith",
+      "image": "https://hstn.tv/-hastentv/wp-content/uploads/2025/09/DSC04455-CAM2-1024x684.jpg",
+      "alt": "Dustan Stanley preaching on a stage"
+    },
+    {
+      "slug": "better-background-music",
+      "type": "text",
+      "title": "You Need Better Background Music for Your Life",
+      "summary": "A hotel lobby, a movie-star strut and the words we play on repeat.",
+      "date": "2024-09-10",
+      "topic": "Faith",
+      "image": "https://hastennations.com/wp-content/uploads/sites/2/2025/10/470887113_977811844160014_6078975515886238779_n-1-1.jpg",
+      "alt": "Dustan Stanley",
+      "focus": "50% 22%"
+    },
+    {
+      "slug": "theres-room-for-you",
+      "type": "video",
+      "title": "There's Room for You: Why the Harvest Still Needs Laborers",
+      "summary": "A video on why there is still room for you in the work.",
+      "date": "",
+      "topic": "Faith",
+      "youtube": "e02vLeTxigo",
+      "image": "",
+      "alt": ""
+    }
+  ]
+}
