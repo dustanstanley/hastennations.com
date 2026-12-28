@@ -22,7 +22,7 @@
     button.className = "switch";
     button.setAttribute("role", "switch");
     button.setAttribute("aria-label", "Dark mode");
-    button.textContent = "Dark";
+    button.innerHTML = 'Dark <span class="track" aria-hidden="true"><span class="knob"></span></span>';
     button.addEventListener("click", function () {
       chosen = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       try { localStorage.setItem(key, chosen); } catch (e) {}
