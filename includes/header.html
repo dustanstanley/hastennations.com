@@ -5,19 +5,49 @@
       <img class="brand__on-paper" src="https://hastennations.com/wp-content/uploads/sites/2/2025/10/New-Hasten-Logo-Black-Medium-1.png" alt="Hasten Nations home" width="600" height="81">
       <img class="brand__on-ink" src="https://hastennations.com/wp-content/uploads/sites/2/2025/10/New-Hasten-Logo-White-Medium.png" alt="Hasten Nations home" width="600" height="81">
     </a>
+    <a class="header-give" href="{{root}}give/">Give</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
       <span class="menu-toggle__label">Menu</span>
       <span class="menu-toggle__bars" aria-hidden="true"></span>
     </button>
     <nav class="site-nav" id="site-menu" aria-label="Main" data-nav>
+      <!-- Phones only: the mountain map lines behind the open menu -->
+      <svg class="site-nav__map" viewBox="0 0 390 844" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path pathLength="1" d="M343 223 344 240 328 247 316 257 301 252 287 249 269 247 269 228 261 214 267 200 274 186 287 178 302 176 318 172 329 185 340 194 342 209z"/>
+        <path pathLength="1" d="M379 230 382 265 351 278 328 301 297 287 268 287 233 278 231 242 216 214 229 184 245 159 268 137 299 140 332 126 350 158 373 174 378 202z"/>
+        <path pathLength="1" d="M422 239 428 294 371 305 339 342 293 322 251 319 196 311 201 254 170 213 190 168 213 129 252 104 296 103 344 87 372 129 403 157 411 197z"/>
+        <path pathLength="1" d="M453 245 472 322 395 337 350 385 290 358 236 348 157 346 157 270 133 212 149 152 186 103 235 69 293 62 358 38 392 104 436 137 441 192z"/>
+        <path pathLength="1" d="M489 252 511 347 411 360 364 434 286 389 220 379 123 376 134 278 84 212 115 138 151 71 214 26 290 26 375 -17 411 79 462 121 470 187z"/>
+        <path pathLength="1" d="M523 259 558 377 434 391 375 476 282 432 205 408 74 419 101 291 32 211 83 125 119 40 194 -16 287 -14 388 -60 431 53 505 95 505 181z"/>
+        <path pathLength="1" d="M81 697 79 714 66 726 50 730 33 727 19 719 6 708 5 690 10 675 17 660 31 649 49 645 66 653 78 666 85 681z"/>
+        <path pathLength="1" d="M116 704 114 739 88 762 55 774 22 763 -3 744 -34 726 -40 691 -25 659 -13 627 16 603 53 603 85 618 111 641 127 672z"/>
+        <path pathLength="1" d="M151 711 154 768 111 801 59 814 11 798 -31 776 -75 745 -77 691 -60 645 -37 601 2 563 58 552 108 579 141 619 161 664z"/>
+        <path pathLength="1" d="M186 719 190 793 131 836 65 860 0 833 -54 802 -113 762 -119 692 -88 632 -66 569 -13 517 63 506 125 548 171 597 203 655z"/>
+        <path pathLength="1" d="M213 724 222 816 149 866 69 901 -8 859 -71 821 -156 782 -161 692 -116 620 -97 535 -27 474 67 465 150 503 210 568 242 646z"/>
+      </svg>
       <ul class="site-nav__list">
+        <li class="site-nav__home"><a href="{{root}}">Home</a></li>
         <li><a href="{{root}}events/">Events</a></li>
         <li><a href="{{root}}mission-team/">Mission Team</a></li>
         <li><a href="{{root}}work/">What we do</a></li>
         <li><a href="{{root}}stories/">Stories</a></li>
         <li><a href="{{root}}about/">About</a></li>
-        <li><a class="site-nav__give" href="{{root}}give/">Give</a></li>
+        <li class="site-nav__give-item"><a class="site-nav__give" href="{{root}}give/">Give</a></li>
       </ul>
+      <!-- Phones only -->
+      <div class="site-nav__line">
+        <svg viewBox="0 0 96 28" width="96" height="28" aria-hidden="true"><path pathLength="1" d="M2 26 20 14l7 5L48 3l13 12 7-4 26 15"/></svg>
+        <p>From Houston to the Himalayas</p>
+      </div>
+      <div class="site-nav__foot">
+        <a href="{{root}}connect/">Connect</a>
+        <ul class="site-nav__social">
+          <li><a href="https://www.instagram.com/hastennations/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/HastenNations/">Facebook</a></li>
+          <li><a href="https://www.youtube.com/@HastenNations">YouTube</a></li>
+          <li><a href="https://www.tiktok.com/@hastennations">TikTok</a></li>
+        </ul>
+      </div>
     </nav>
   </div>
 </header>
