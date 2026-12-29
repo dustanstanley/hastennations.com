@@ -29,6 +29,36 @@
   .dispatch-photo--portrait img { aspect-ratio: 1; }
 }
 
+/* Title, subtitle and date sit on the story's photo. To move the photo so faces
+   stay clear of the words, set --focus on .story-hero, for example "50% 20%". */
+.story-hero { position: relative; display: grid; min-height: min(100svh - var(--header-h), 58rem); background: var(--ink); color: var(--paper); }
+.story-hero > * { grid-area: 1 / 1; min-width: 0; }
+.story-hero .dispatch-photo { position: relative; max-width: none; width: 100%; margin: 0; }
+.story-hero .photo__frame { position: absolute; inset: 0; }
+.story-hero .photo__frame img { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; object-position: var(--focus, 50% 40%); }
+.story-hero .dispatch-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(20 18 16 / 0.94) 0%, rgb(20 18 16 / 0.8) 34%, rgb(20 18 16 / 0.42) 62%, rgb(20 18 16 / 0.05) 100%);
+}
+.story-hero .dispatch-head { position: relative; z-index: 3; align-self: end; width: 100%; padding-block: 42svh clamp(1.75rem, 4vw, 3.5rem); }
+.story-hero .dispatch-head__meta { margin: var(--space-3) 0 0; padding-block: 0.8rem 0; border-block: var(--line) solid var(--paper); border-bottom: 0; justify-content: flex-start; }
+.story-hero h1 { max-width: 18ch; font-size: clamp(2.1rem, 1.2rem + 4vw, 5.5rem); }
+.story-hero .lead { margin-top: var(--space-2); max-width: 44ch; }
+.story-hero__caption { padding-top: 0.75rem; font-size: var(--size-small); color: var(--soft); }
+
+/* For a portrait: on wide screens the photo sits on the right, beside the words */
+@media (min-width: 60rem) {
+  .story-hero--portrait .photo__frame { left: 42%; }
+  .story-hero--portrait .dispatch-photo::after { background: linear-gradient(to right, var(--ink) 42%, rgb(20 18 16 / 0.35) 62%, rgb(20 18 16 / 0) 80%), linear-gradient(to top, rgb(20 18 16 / 0.8), rgb(20 18 16 / 0) 45%); }
+}
+
+/* For a row of faces: the photo fills the top and fades out before the words begin */
+.story-hero--faces .photo__frame { bottom: 34%; }
+.story-hero--faces .dispatch-photo::after { background: linear-gradient(to top, var(--ink) 34%, rgb(20 18 16 / 0.55) 46%, rgb(20 18 16 / 0) 62%); }
+.story-hero--faces h1 { max-width: 26ch; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 3.75rem); }
+
 /* For a story with no photo: a big word or number on green */
 .dispatch-type {
   display: grid;
