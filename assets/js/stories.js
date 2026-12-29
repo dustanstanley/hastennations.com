@@ -202,6 +202,9 @@
     if (/^https:\/\//.test(item.link || '')) {
       var link = make('a', 'button', item.linkText || 'Find out more');
       link.href = item.link;
+      if (/^https:\/\/[^\/]+\.churchcenter\.com\//.test(item.link)) {
+        link.setAttribute('data-open-in-church-center-modal', 'true');
+      }
       body.appendChild(link);
     }
     row.appendChild(body);

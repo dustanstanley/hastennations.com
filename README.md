@@ -71,6 +71,14 @@ Follow the same steps with `_templates/story-video.html`. In `data/stories.json`
 
 Open `_templates/events-example.json`, copy the event block and paste it between the square brackets in `data/events.json`. Change the words and date. When an event has passed, it hides itself. When there are none, the page shows an invitation instead.
 
+## Link to a Planning Center form or giving page
+
+Add `data-open-in-church-center-modal="true"` to the link and it opens in a pop-up:
+
+`<a class="button" href="https://hasten.churchcenter.com/people/forms/570973" data-open-in-church-center-modal="true">Stay in touch</a>`
+
+Every page already loads Planning Center's script. Event links from `data/events.json` get the tag by themselves. On phones, Planning Center opens a new tab instead of a pop-up; that is its own design.
+
 ## Change the look
 
 Open `assets/css/tokens.css`. For example, change `--green` once and every green thing on the site changes (`--brown`, `--clay` and `--sand` are the earth tones). The bold green block on `404.html` has its own colors inside that file, because that page has to work anywhere.
