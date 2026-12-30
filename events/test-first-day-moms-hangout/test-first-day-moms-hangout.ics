@@ -4,10 +4,10 @@ PRODID:-//Hasten Nations//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:test-back-to-school-cookout-1@hastennations.com
+UID:test-first-day-moms-hangout-1@hastennations.com
 DTSTAMP:20261230T000000Z
-DTSTART:20270815T220000Z
-SUMMARY:TEST: Back-to-School Cookout
+DTSTART:20270811T133000Z
+SUMMARY:TEST: First Day of School Moms Hangout
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 END:VCALENDAR

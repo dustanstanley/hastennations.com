@@ -6,61 +6,26 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:test-thursdays-spring-2027-1@hastennations.com
 DTSTAMP:20261230T000000Z
-DTSTART:20270401T233000Z
+DTSTART:20270506T233000Z
 SUMMARY:TEST: Thursdays: Eat, Study, Pray
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 BEGIN:VEVENT
 UID:test-thursdays-spring-2027-2@hastennations.com
 DTSTAMP:20261230T000000Z
-DTSTART:20270408T233000Z
+DTSTART:20270513T233000Z
 SUMMARY:TEST: Thursdays: Eat, Study, Pray
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 BEGIN:VEVENT
 UID:test-thursdays-spring-2027-3@hastennations.com
 DTSTAMP:20261230T000000Z
-DTSTART:20270415T233000Z
-SUMMARY:TEST: Thursdays: Eat, Study, Pray
-DESCRIPTION:Test event. Not a real date.
-END:VEVENT
-BEGIN:VEVENT
-UID:test-thursdays-spring-2027-4@hastennations.com
-DTSTAMP:20261230T000000Z
-DTSTART:20270422T233000Z
-SUMMARY:TEST: Thursdays: Eat, Study, Pray
-DESCRIPTION:Test event. Not a real date.
-END:VEVENT
-BEGIN:VEVENT
-UID:test-thursdays-spring-2027-5@hastennations.com
-DTSTAMP:20261230T000000Z
-DTSTART:20270429T233000Z
-SUMMARY:TEST: Thursdays: Eat, Study, Pray
-DESCRIPTION:Test event. Not a real date.
-END:VEVENT
-BEGIN:VEVENT
-UID:test-thursdays-spring-2027-6@hastennations.com
-DTSTAMP:20261230T000000Z
-DTSTART:20270506T233000Z
-SUMMARY:TEST: Thursdays: Eat, Study, Pray
-DESCRIPTION:Test event. Not a real date.
-END:VEVENT
-BEGIN:VEVENT
-UID:test-thursdays-spring-2027-7@hastennations.com
-DTSTAMP:20261230T000000Z
-DTSTART:20270513T233000Z
-SUMMARY:TEST: Thursdays: Eat, Study, Pray
-DESCRIPTION:Test event. Not a real date.
-END:VEVENT
-BEGIN:VEVENT
-UID:test-thursdays-spring-2027-8@hastennations.com
-DTSTAMP:20261230T000000Z
 DTSTART:20270520T233000Z
 SUMMARY:TEST: Thursdays: Eat, Study, Pray
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 BEGIN:VEVENT
-UID:test-thursdays-spring-2027-9@hastennations.com
+UID:test-thursdays-spring-2027-4@hastennations.com
 DTSTAMP:20261230T000000Z
 DTSTART:20270527T233000Z
 SUMMARY:TEST: Thursdays: Eat, Study, Pray

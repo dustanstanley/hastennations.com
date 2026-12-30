@@ -4,10 +4,10 @@ PRODID:-//Hasten Nations//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:test-thanksgiving-invite-day-1@hastennations.com
+UID:test-team-night-february-1@hastennations.com
 DTSTAMP:20261230T000000Z
-DTSTART:20271113T160000Z
-SUMMARY:TEST: Thanksgiving Invite Day
+DTSTART:20270212T003000Z
+SUMMARY:TEST: Team Night: Games and Practice
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 END:VCALENDAR

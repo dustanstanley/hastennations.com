@@ -23,33 +23,20 @@
       "image": "https://images.unsplash.com/photo-1609234656381-73e732808098?w=1000&h=667&fit=crop&q=75&auto=format",
       "alt": "A few people stand close in a plain room, praying with their hands on a friend's shoulders",
       "credit": "Stock photo: Adrianna Geo, Unsplash",
-      "season": "April and May 2027: Serve together"
-    },
-    {
-      "slug": "test-thursdays-winter-2027",
-      "title": "Thursdays: Eat, Study, Pray",
-      "date": "2027-01-14",
-      "time": "6:30 PM",
-      "place": "Place to be decided",
-      "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
-      "kind": "Every Thursday",
-      "season": "January to March 2027: Pray and ask",
-      "test": true,
-      "endDate": "2027-03-25",
-      "repeats": "11 Thursdays"
+      "season": "April and May 2027: Night of Prayer, then Thursdays"
     },
     {
       "slug": "test-thursdays-spring-2027",
       "title": "Thursdays: Eat, Study, Pray",
-      "date": "2027-04-01",
+      "date": "2027-05-06",
       "time": "6:30 PM",
       "place": "Place to be decided",
       "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
       "kind": "Every Thursday",
-      "season": "April and May 2027: Serve together",
+      "season": "April and May 2027: Night of Prayer, then Thursdays",
       "test": true,
       "endDate": "2027-05-27",
-      "repeats": "9 Thursdays"
+      "repeats": "4 Thursdays"
     },
     {
       "slug": "test-thursdays-june-2027",
@@ -91,6 +78,50 @@
       "repeats": "14 Thursdays"
     },
     {
+      "slug": "test-team-dinner",
+      "title": "Team Dinner",
+      "date": "2027-01-21",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, stories and why we are here.",
+      "kind": "Team building",
+      "season": "January to March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-team-night-february",
+      "title": "Team Night: Games and Practice",
+      "date": "2027-02-11",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, a few games, and practice starting real conversations.",
+      "kind": "Team building",
+      "season": "January to March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-team-night-march",
+      "title": "Team Night: Are We Ready?",
+      "date": "2027-03-11",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, prayer and an honest look at Night of Prayer.",
+      "kind": "Team building",
+      "season": "January to March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-team-night-april",
+      "title": "Team Night: Everyone Has a Job",
+      "date": "2027-04-08",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "We walk through Night of Prayer from start to finish.",
+      "kind": "Team building",
+      "season": "April and May 2027: Night of Prayer, then Thursdays",
+      "test": true
+    },
+    {
       "slug": "test-meet-your-neighbors",
       "title": "Meet Your Neighbors",
       "date": "2027-01-30",
@@ -98,7 +129,7 @@
       "place": "Place to be decided",
       "summary": "Go out in pairs, listen well and offer to pray.",
       "kind": "Last Saturday",
-      "season": "January to March 2027: Pray and ask",
+      "season": "January to March 2027: Build a team",
       "test": true
     },
     {
@@ -107,9 +138,9 @@
       "date": "2027-02-27",
       "time": "10:00 AM",
       "place": "Place to be decided",
-      "summary": "Serve a neighbor, share Jesus and invite someone to dinner.",
+      "summary": "Serve a neighbor, share Jesus and make a personal invitation.",
       "kind": "Last Saturday",
-      "season": "January to March 2027: Pray and ask",
+      "season": "January to March 2027: Build a team",
       "test": true
     },
     {
@@ -120,7 +151,7 @@
       "place": "Place to be decided",
       "summary": "Serve, share and invite people to our Easter table.",
       "kind": "Last Saturday",
-      "season": "January to March 2027: Pray and ask",
+      "season": "January to March 2027: Build a team",
       "test": true
     },
     {
@@ -131,7 +162,7 @@
       "place": "Place to be decided",
       "summary": "An Easter dinner for anyone who would like company.",
       "kind": "Holiday",
-      "season": "January to March 2027: Pray and ask",
+      "season": "January to March 2027: Build a team",
       "test": true
     },
     {
@@ -142,16 +173,16 @@
       "place": "Place to be decided",
       "summary": "Pack diapers for local moms, and invite people to Night of Prayer.",
       "kind": "Last Saturday",
-      "season": "April and May 2027: Serve together",
+      "season": "April and May 2027: Night of Prayer, then Thursdays",
       "test": true
     },
     {
       "slug": "test-summer-cookout",
       "title": "Summer Cookout",
-      "date": "2027-06-13",
+      "date": "2027-06-27",
       "time": "5:00 PM",
       "place": "Place to be decided",
-      "summary": "Good food and time to get to know one another.",
+      "summary": "Good food and time together before our July rest.",
       "kind": "Holiday",
       "season": "June and July 2027: Share a table, then rest",
       "test": true
@@ -168,13 +199,13 @@
       "test": true
     },
     {
-      "slug": "test-back-to-school-cookout",
-      "title": "Back-to-School Cookout",
-      "date": "2027-08-15",
-      "time": "5:00 PM",
-      "place": "Place to be decided",
-      "summary": "Food, games and prayer for the new school year.",
-      "kind": "Holiday",
+      "slug": "test-first-day-moms-hangout",
+      "title": "First Day of School Moms Hangout",
+      "date": "2027-08-11",
+      "time": "8:30 AM",
+      "place": "Klein ISD area, place to be decided",
+      "summary": "Coffee and company after the first drop-off.",
+      "kind": "Moms",
       "season": "August to December 2027: Gather and invite",
       "test": true
     },
@@ -223,17 +254,6 @@
       "test": true
     },
     {
-      "slug": "test-thanksgiving-invite-day",
-      "title": "Thanksgiving Invite Day",
-      "date": "2027-11-13",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve, share and find the people who could use a place at the table.",
-      "kind": "Last Saturday",
-      "season": "August to December 2027: Gather and invite",
-      "test": true
-    },
-    {
       "slug": "test-thanksgiving-table",
       "title": "Thanksgiving Table",
       "date": "2027-11-21",
@@ -246,11 +266,22 @@
     },
     {
       "slug": "test-christmas-giving",
-      "title": "Christmas Giving Day",
-      "date": "2027-12-18",
+      "title": "Christmas Giving Outreach",
+      "date": "2027-11-27",
       "time": "10:00 AM",
       "place": "Place to be decided",
-      "summary": "Pack and deliver gifts to families nearby.",
+      "summary": "Pack and deliver Christmas gifts to families nearby.",
+      "kind": "Last Saturday",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-christmas-party",
+      "title": "Christmas Party",
+      "date": "2027-12-18",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Food, carols and the story of Jesus' birth.",
       "kind": "Holiday",
       "season": "August to December 2027: Gather and invite",
       "test": true
