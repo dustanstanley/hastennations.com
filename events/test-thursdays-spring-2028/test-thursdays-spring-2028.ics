@@ -101,4 +101,18 @@ DTSTART:20280413T233000Z
 SUMMARY:TEST: Thursdays: Eat, Study, Pray
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-spring-2028-15@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20280420T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-spring-2028-16@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20280427T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
 END:VCALENDAR

@@ -74,8 +74,8 @@
       "kind": "Every Thursday",
       "season": "January to April 2028: Train and send",
       "test": true,
-      "endDate": "2028-04-13",
-      "repeats": "14 Thursdays"
+      "endDate": "2028-04-27",
+      "repeats": "16 Thursdays"
     },
     {
       "slug": "test-team-dinner",
@@ -328,6 +328,168 @@
       "summary": "A simple meal, worship and thanks on Easter evening.",
       "kind": "Holiday",
       "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-practice-sunday",
+      "title": "Practice Sunday",
+      "date": "2028-04-23",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "The team runs through a Sunday evening from start to finish.",
+      "kind": "Team building",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-prayer-before-sundays",
+      "title": "A Night to Pray Before We Begin",
+      "date": "2028-04-29",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "One evening of prayer before Sunday services start.",
+      "kind": "Last Saturday",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-thursdays-summer-2028",
+      "title": "Thursdays: Eat, Study, Pray",
+      "date": "2028-05-04",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
+      "kind": "Every Thursday",
+      "season": "May to July 2028: Sundays begin",
+      "test": true,
+      "endDate": "2028-06-29",
+      "repeats": "9 Thursdays"
+    },
+    {
+      "slug": "test-sundays-summer-2028",
+      "title": "Sunday Services",
+      "date": "2028-05-07",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, teaching from the life of Jesus and time together.",
+      "kind": "Every Sunday",
+      "season": "May to July 2028: Sundays begin",
+      "test": true,
+      "endDate": "2028-07-30",
+      "repeats": "13 Sundays"
+    },
+    {
+      "slug": "test-invite-day-may-2028",
+      "title": "Invite Day",
+      "date": "2028-05-20",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Serve neighbors, share Jesus and invite people to Sunday.",
+      "kind": "Last Saturday",
+      "season": "May to July 2028: Sundays begin",
+      "test": true
+    },
+    {
+      "slug": "test-cold-water-saturday-2028",
+      "title": "Cold Water Saturday",
+      "date": "2028-06-24",
+      "time": "9:00 AM",
+      "place": "Place to be decided",
+      "summary": "Hand out cold water, listen and pray with people.",
+      "kind": "Last Saturday",
+      "season": "May to July 2028: Sundays begin",
+      "test": true
+    },
+    {
+      "slug": "test-sundays-fall-2028",
+      "title": "Sunday Services",
+      "date": "2028-08-06",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, teaching from the life of Jesus and time together.",
+      "kind": "Every Sunday",
+      "season": "August to December 2028: Grow steady",
+      "test": true,
+      "endDate": "2028-12-24",
+      "repeats": "21 Sundays"
+    },
+    {
+      "slug": "test-thursdays-fall-2028",
+      "title": "Thursdays: Eat, Study, Pray",
+      "date": "2028-08-03",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
+      "kind": "Every Thursday",
+      "season": "August to December 2028: Grow steady",
+      "test": true,
+      "endDate": "2028-12-14",
+      "repeats": "19 Thursdays"
+    },
+    {
+      "slug": "test-team-day-august-2028",
+      "title": "Team Day: Our First Three Months",
+      "date": "2028-08-12",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "An honest look at how Sundays are going.",
+      "kind": "Team building",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-welcome-saturday-2028",
+      "title": "Welcome Saturday",
+      "date": "2028-08-26",
+      "time": "9:00 AM",
+      "place": "Place to be decided",
+      "summary": "Meet people who are new to the area and make them feel welcome.",
+      "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-luke-10-day-2028",
+      "title": "Luke 10: Come and See Day",
+      "date": "2028-09-30",
+      "time": "9:00 AM",
+      "place": "Place to be decided",
+      "summary": "One day of prayer, serving, sharing Jesus and dinner together.",
+      "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-evening-about-jesus-2028",
+      "title": "An Evening About Jesus",
+      "date": "2028-10-28",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
+      "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-christmas-giving-2028",
+      "title": "Christmas Giving Outreach",
+      "date": "2028-11-25",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Pack and deliver Christmas gifts to families nearby.",
+      "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-christmas-party-2028",
+      "title": "Christmas Party",
+      "date": "2028-12-16",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Food, carols and the story of Jesus' birth.",
+      "kind": "Holiday",
+      "season": "August to December 2028: Grow steady",
       "test": true
     }
   ]
