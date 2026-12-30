@@ -206,22 +206,29 @@
   }
 
   /* Events ----------------------------------------------------------------------- */
-  function eventRow(item, day) {
+  /* One day, or two or more days when the event has an "endDate". */
+  function eventRow(item, day, last) {
+    var many = last > day;
+    var join = last - day < 36 * 36e5 ? [' & ', ' and '] : [' to ', ' to '];
+    function span(style, word) {
+      var first = day.toLocaleDateString('en-US', style);
+      return many ? first + word + last.toLocaleDateString('en-US', style) : first;
+    }
     var row = make('article', 'event');
     var body = make('div');
-    row.appendChild(make('p', 'event__date', day.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })));
-    body.appendChild(make('h3', '', item.title));
-    var details = [day.toLocaleDateString('en-US', { weekday: 'long' }), item.time, item.place].filter(Boolean).join(' / ');
+    row.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0])));
+    var title = make('h3');
+    var link = make('a', '', item.title);
+    link.href = root + 'events/' + item.slug + '/';
+    title.appendChild(link);
+    body.appendChild(title);
+    var details = [span({ weekday: 'long' }, join[1]), item.time, item.place].filter(Boolean).join(' / ');
     body.appendChild(make('p', 'event__details', details));
-    if (item.description) body.appendChild(make('p', 'event__text', item.description));
-    if (/^https:\/\//.test(item.link || '')) {
-      var link = make('a', 'button', item.linkText || 'Find out more');
-      link.href = item.link;
-      if (/^https:\/\/[^\/]+\.churchcenter\.com\//.test(item.link)) {
-        link.setAttribute('data-open-in-church-center-modal', 'true');
-      }
-      body.appendChild(link);
-    }
+    if (item.summary) body.appendChild(make('p', 'event__text', item.summary));
+    var more = make('a', 'button', 'See the details');
+    more.href = link.href;
+    more.setAttribute('aria-label', 'See the details: ' + item.title);
+    body.appendChild(more);
     row.appendChild(body);
     return row;
   }
@@ -233,20 +240,29 @@
       var today = new Date();
       today.setHours(0, 0, 0, 0);
       var next = (data.events || []).map(function (item) {
-        return { item: item, day: parseDay(item.date) };
+        var day = parseDay(item.date);
+        return { item: item, day: day, last: parseDay(item.endDate) || day };
       }).filter(function (entry) {
-        return entry.item.title && entry.day && entry.day >= today;
+        return entry.item.title && /^[a-z0-9-]+$/.test(entry.item.slug || '') && entry.day && entry.last >= today;
       }).sort(function (a, b) { return a.day - b.day; });
       if (!next.length) return;
       var list = target.querySelector('[data-event-list]');
-      list.replaceChildren.apply(list, next.map(function (entry) { return eventRow(entry.item, entry.day); }));
+      list.replaceChildren.apply(list, next.map(function (entry) { return eventRow(entry.item, entry.day, entry.last); }));
       target.hidden = false;
       document.querySelector('[data-no-events]').hidden = true;
     }).catch(function () { /* the invitation already on the page stays */ });
+  }
+
+  /* An event's own page says so once the last day is over */
+  function markPastEvent() {
+    var note = document.querySelector('[data-event-ends]');
+    var last = note && parseDay(note.dataset.eventEnds);
+    if (last) note.hidden = new Date() < new Date(last.getFullYear(), last.getMonth(), last.getDate() + 1);
   }
 
   document.addEventListener('csi:load', showLatest);
   showLatest();
   showArchive();
   showEvents();
+  markPastEvent();
 }());

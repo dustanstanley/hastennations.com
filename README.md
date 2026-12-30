@@ -14,7 +14,7 @@ Plain web pages. Nothing to install and nothing to build. Change a file, save it
 | The end of every story | `includes/story-footer.html` |
 | Colors, fonts, sizes and spacing | `assets/css/tokens.css` |
 | The list of stories | `data/stories.json` |
-| Events | `data/events.json` |
+| The list of events | `data/events.json` |
 | A page's own words | that page's folder, for example `about/index.html` |
 
 ## The mission statement
@@ -69,7 +69,15 @@ Follow the same steps with `_templates/story-video.html`. In `data/stories.json`
 
 ## Add an event
 
-Open `_templates/events-example.json`, copy the event block and paste it between the square brackets in `data/events.json`. Change the words and date. When an event has passed, it hides itself. When there are none, the page shows an invitation instead.
+Events work like stories: each one has its own page, and a short list links to it.
+
+1. Make a folder in `events/` with a short name, like `night-of-prayer`.
+2. Copy `_templates/event.html` into it, rename the copy `index.html`, replace everything in CAPITALS and delete the line marked DELETE THIS LINE.
+3. Copy the block in `_templates/events-example.json` into `data/events.json`. `slug` must match the folder name. Use `endDate` only when it lasts more than one day.
+4. For the Add to calendar button, copy `events/night-of-prayer/night-of-prayer.ics` into the new folder, rename it to match, and change the times, place and words. Its times are in UTC: 6 PM Houston is 23:00Z in summer time and 00:00Z the next day in winter. Change the UID too.
+5. Add the new address to `sitemap.xml`.
+
+The list sorts itself by date. When an event has passed, it leaves the list, and its own page says it has already happened. With no events coming up, the Events page shows an invitation instead.
 
 ## Link to a Planning Center form or giving page
 
@@ -77,7 +85,7 @@ Add `data-open-in-church-center-modal="true"` to the link and it opens in a pop-
 
 `<a class="button" href="https://hasten.churchcenter.com/people/forms/570973" data-open-in-church-center-modal="true">Stay in touch</a>`
 
-Every page already loads Planning Center's script. Event links from `data/events.json` get the tag by themselves. On phones, Planning Center opens a new tab instead of a pop-up; that is its own design.
+Every page already loads Planning Center's script. On phones, Planning Center opens a new tab instead of a pop-up; that is its own design.
 
 ## Change the look
 

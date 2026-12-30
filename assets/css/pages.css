@@ -193,6 +193,22 @@
 .event__text { margin-top: 1rem; max-width: var(--measure); }
 .event .button { margin-top: 1.25rem; }
 @media (min-width: 60rem) { .event { grid-template-columns: 5fr 7fr; } }
+.event h3 a { text-decoration: none; }
+.event h3 a:hover { text-decoration: underline; }
+
+/* An event's own page */
+.event-page { padding-bottom: var(--space-6); }
+.event-page__past { margin-top: var(--space-4); font-weight: 700; }
+.event-page__body { display: grid; gap: var(--space-4) 3rem; padding-block: var(--space-4); border-top: var(--line) solid var(--ink); }
+.event-page__facts { display: grid; gap: var(--space-3); align-content: start; margin: 0; }
+.event-page__facts dt { font-family: var(--font-display); font-size: 1.5rem; color: var(--green); }
+.event-page__facts dd { margin: 0.35rem 0 0; font-weight: 700; }
+.event-page__calendar { margin-top: var(--space-3); }
+.event-page__calendar p { margin-top: 0.9rem; }
+.event-page__text { max-width: var(--measure); font-size: 1.15rem; }
+.event-page__text > * + * { margin-top: 1rem; }
+.event-page__text h2 { margin-top: var(--space-4); font-size: 1.75rem; }
+@media (min-width: 60rem) { .event-page__body { grid-template-columns: 5fr 7fr; } }
 .no-events { padding-block: var(--space-4) var(--space-6); }
 .no-events .copy { margin-top: var(--space-3); }
 /* On phones the end chairs are cropped off so the table stays big enough to read */

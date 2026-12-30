@@ -1,3 +1,13 @@
 {
-  "events": []
+  "events": [
+    {
+      "slug": "night-of-prayer",
+      "title": "Night of Prayer",
+      "date": "2027-04-30",
+      "endDate": "2027-05-01",
+      "time": "6:00 PM both nights",
+      "place": "Klein ISD Multipurpose Center",
+      "summary": "Two nights of prayer for anyone who is sick, suffering or struggling. We're also giving away 100 boxes of diapers to moms and moms-to-be."
+    }
+  ]
 }
