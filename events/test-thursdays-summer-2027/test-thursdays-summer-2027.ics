@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hasten Nations//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-1@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270603T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-2@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270610T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-3@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270617T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-4@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270624T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-5@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270701T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-6@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270708T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-7@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270715T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-8@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270722T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-summer-2027-9@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270729T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+END:VCALENDAR

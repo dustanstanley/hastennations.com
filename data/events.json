@@ -39,17 +39,17 @@
       "repeats": "4 Thursdays"
     },
     {
-      "slug": "test-thursdays-june-2027",
+      "slug": "test-thursdays-summer-2027",
       "title": "Thursdays: Eat, Study, Pray",
       "date": "2027-06-03",
       "time": "6:30 PM",
       "place": "Place to be decided",
       "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
       "kind": "Every Thursday",
-      "season": "June and July 2027: Share a table, then rest",
+      "season": "June and July 2027: Keep the table going",
       "test": true,
-      "endDate": "2027-06-24",
-      "repeats": "4 Thursdays"
+      "endDate": "2027-07-29",
+      "repeats": "9 Thursdays"
     },
     {
       "slug": "test-thursdays-fall-2027",
@@ -67,7 +67,7 @@
     {
       "slug": "test-thursdays-spring-2028",
       "title": "Thursdays: Eat, Study, Pray",
-      "date": "2028-01-13",
+      "date": "2028-01-06",
       "time": "6:30 PM",
       "place": "Place to be decided",
       "summary": "Dinner, the life of Jesus and prayer, every Thursday.",
@@ -75,7 +75,7 @@
       "season": "January to April 2028: Train and send",
       "test": true,
       "endDate": "2028-04-27",
-      "repeats": "16 Thursdays"
+      "repeats": "17 Thursdays"
     },
     {
       "slug": "test-team-dinner",
@@ -182,9 +182,9 @@
       "date": "2027-06-27",
       "time": "5:00 PM",
       "place": "Place to be decided",
-      "summary": "Good food and time together before our July rest.",
+      "summary": "Good food and time to get to know one another.",
       "kind": "Holiday",
-      "season": "June and July 2027: Share a table, then rest",
+      "season": "June and July 2027: Keep the table going",
       "test": true
     },
     {
@@ -195,7 +195,7 @@
       "place": "Place to be decided",
       "summary": "Hand out cold water, listen and pray with people.",
       "kind": "Last Saturday",
-      "season": "June and July 2027: Share a table, then rest",
+      "season": "June and July 2027: Keep the table going",
       "test": true
     },
     {
