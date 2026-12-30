@@ -188,11 +188,11 @@
 
 /* Events ----------------------------------------------------------------------------------------- */
 .event { display: grid; gap: 1rem 3rem; padding-block: var(--space-4); border-top: var(--line) solid var(--ink); }
-.event__date { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1; color: var(--green); }
+.event__date { font-family: var(--font-display); font-size: 2.5rem; line-height: 1; color: var(--green); }
 .event__details { margin-top: 0.5rem; font-weight: 700; }
 .event__text { margin-top: 1rem; max-width: var(--measure); }
 .event .button { margin-top: 1.25rem; }
-@media (min-width: 60rem) { .event { grid-template-columns: 5fr 7fr; } }
+@media (min-width: 60rem) { .event { grid-template-columns: 5fr 7fr; } .event__date { font-size: 2rem; } }
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
 
