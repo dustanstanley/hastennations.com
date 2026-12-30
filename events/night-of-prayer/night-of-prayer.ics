@@ -9,16 +9,7 @@ DTSTAMP:20261230T000000Z
 DTSTART:20270430T230000Z
 SUMMARY:Night of Prayer
 LOCATION:Klein ISD Multipurpose Center\, 7500 FM 2920\, Klein\, TX 77379
-DESCRIPTION:Two nights of prayer with Hasten Nations\, for anyone who needs a
-  touch from God.
-END:VEVENT
-BEGIN:VEVENT
-UID:night-of-prayer-2@hastennations.com
-DTSTAMP:20261230T000000Z
-DTSTART:20270501T230000Z
-SUMMARY:Night of Prayer
-LOCATION:Klein ISD Multipurpose Center\, 7500 FM 2920\, Klein\, TX 77379
-DESCRIPTION:Two nights of prayer with Hasten Nations\, for anyone who needs a
+DESCRIPTION:A night of prayer with Hasten Nations\, for anyone who needs a
   touch from God.
 END:VEVENT
 END:VCALENDAR
