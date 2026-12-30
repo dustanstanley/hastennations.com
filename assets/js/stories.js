@@ -218,7 +218,24 @@
     var row = make('article', 'event');
     var body = make('div');
     var year = last.getFullYear() === new Date().getFullYear() ? '' : ', ' + last.getFullYear();
-    row.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
+    var side = make('div');
+    side.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
+    var src = imageUrl(item.image);
+    if (src) {
+      var figure = make('figure', 'photo event__photo');
+      var frame = make('div', 'photo__frame');
+      var img = make('img');
+      img.loading = 'lazy';
+      img.width = 1000;
+      img.height = 667;
+      img.alt = item.alt || '';
+      img.src = src;
+      frame.appendChild(img);
+      figure.appendChild(frame);
+      if (item.credit) figure.appendChild(make('figcaption', '', item.credit));
+      side.appendChild(figure);
+    }
+    row.appendChild(side);
     var title = make('h3');
     var link = make('a', '', item.title);
     link.href = root + 'events/' + item.slug + '/';

@@ -6,7 +6,10 @@
       "date": "2028-04-14",
       "time": "7:00 PM",
       "place": "Klein ISD Multipurpose Center",
-      "summary": "Share a meal, get to know one another and remember what Jesus did for us on the cross. Registration is required."
+      "summary": "Share a meal, get to know one another and remember what Jesus did for us on the cross. Registration is required.",
+      "image": "https://images.unsplash.com/photo-1778694277039-5cbf0b9a1fcf?w=1000&h=667&fit=crop&q=75&auto=format",
+      "alt": "Six friends share a candlelit dinner at one long wooden table",
+      "credit": "Stock photo: Romain Gal, Unsplash"
     },
     {
       "slug": "night-of-prayer",
@@ -15,7 +18,10 @@
       "endDate": "2027-05-01",
       "time": "6:00 PM both nights",
       "place": "Klein ISD Multipurpose Center",
-      "summary": "Two nights of prayer for anyone who is sick, suffering or struggling. We're also giving away 100 boxes of diapers to moms and moms-to-be."
+      "summary": "Two nights of prayer for anyone who is sick, suffering or struggling. We're also giving away 100 boxes of diapers to moms and moms-to-be.",
+      "image": "https://images.unsplash.com/photo-1609234656381-73e732808098?w=1000&h=667&fit=crop&q=75&auto=format",
+      "alt": "A few people stand close in a plain room, praying with their hands on a friend's shoulders",
+      "credit": "Stock photo: Adrianna Geo, Unsplash"
     }
   ]
 }

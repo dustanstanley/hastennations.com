@@ -8,6 +8,9 @@
       "endDate": "2099-02-01",
       "time": "6:30 PM",
       "place": "Name of the place",
+      "image": "assets/img/photo.jpg",
+      "alt": "What the photo shows",
+      "credit": "Stock photo: photographer (delete this line for our own photos)",
       "summary": "One friendly sentence about what will happen."
     }
   ]
