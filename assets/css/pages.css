@@ -197,6 +197,18 @@
 .event__text { margin-top: 1rem; max-width: var(--measure); }
 .event .button { margin-top: 1.25rem; }
 @media (min-width: 60rem) { .event { grid-template-columns: 5fr 7fr; } }
+.event--plain { padding-block: 1.75rem; }
+.event--plain h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); }
+.event--plain .event__text { margin-top: 0.5rem; }
+.event--plain .button { margin-top: 1rem; padding: 0.6em 1.1em; font-size: 1rem; }
+.event__kind { margin-bottom: 0.4rem; font-weight: 700; color: var(--brown); }
+.event-hero .event__kind { color: var(--sand); }
+.event-season { margin-block: var(--space-5) var(--space-3); font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem); }
+.test-note { max-width: var(--measure); margin-block: var(--space-3); padding: 1rem 1.25rem; border: var(--line) dashed var(--brown); }
+.event-page > .test-note { grid-column: 1 / -1; margin-block: 0; }
+.event-hero.event-hero--plain { background: var(--green-dark); }
+.event-hero.event-hero--plain::after { display: none; }
+@media (max-width: 59.99rem) { .event-hero.event-hero--plain { aspect-ratio: auto; } }
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
 

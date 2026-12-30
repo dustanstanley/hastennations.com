@@ -234,14 +234,17 @@
       if (item.credit) figure.appendChild(make('figcaption', '', item.credit));
       side.appendChild(figure);
     }
+    /* Without a picture, the date takes the left side and the row stays short */
+    if (!src) row.classList.add('event--plain');
     row.appendChild(side);
     var title = make('h3');
     var link = make('a', '', item.title);
     link.href = root + 'events/' + item.slug + '/';
     title.appendChild(link);
-    body.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
+    (src ? body : side).appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
+    if (item.kind) body.appendChild(make('p', 'event__kind', (item.test ? 'Test / ' : '') + item.kind));
     body.appendChild(title);
-    var details = [span({ weekday: 'long' }, join[1]), item.time, item.place].filter(Boolean).join(' / ');
+    var details = [item.repeats || span({ weekday: 'long' }, join[1]), item.time, item.place].filter(Boolean).join(' / ');
     body.appendChild(make('p', 'event__details', details));
     if (item.summary) body.appendChild(make('p', 'event__text', item.summary));
     var more = make('a', 'button', 'See the details');
@@ -266,7 +269,18 @@
       }).sort(function (a, b) { return a.day - b.day; });
       if (!next.length) return;
       var list = target.querySelector('[data-event-list]');
-      list.replaceChildren.apply(list, next.map(function (entry) { return eventRow(entry.item, entry.day, entry.last); }));
+      var season = '';
+      var rows = [];
+      if (data.note) rows.push(make('p', 'test-note', data.note));
+      next.forEach(function (entry) {
+        /* A new season gets its own heading */
+        if (entry.item.season && entry.item.season !== season) {
+          season = entry.item.season;
+          rows.push(make('h2', 'event-season', season));
+        }
+        rows.push(eventRow(entry.item, entry.day, entry.last));
+      });
+      list.replaceChildren.apply(list, rows);
       target.hidden = false;
       document.querySelector('[data-no-events]').hidden = true;
     }).catch(function () { /* the invitation already on the page stays */ });

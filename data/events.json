@@ -1,4 +1,5 @@
 {
+  "note": "Events marked Test are a planning exercise. They are not real dates, and most will be deleted.",
   "events": [
     {
       "slug": "good-friday-community-supper",
@@ -9,7 +10,8 @@
       "summary": "Share a meal, get to know one another and remember what Jesus did for us on the cross. Registration is required.",
       "image": "https://images.unsplash.com/photo-1778694277039-5cbf0b9a1fcf?w=1000&h=667&fit=crop&q=75&auto=format",
       "alt": "Six friends share a candlelit dinner at one long wooden table",
-      "credit": "Stock photo: Romain Gal, Unsplash"
+      "credit": "Stock photo: Romain Gal, Unsplash",
+      "season": "January to April 2028: Train and send"
     },
     {
       "slug": "night-of-prayer",
@@ -20,7 +22,291 @@
       "summary": "A night of prayer for anyone who is sick, suffering or struggling. We're also giving away 100 boxes of diapers to moms and moms-to-be.",
       "image": "https://images.unsplash.com/photo-1609234656381-73e732808098?w=1000&h=667&fit=crop&q=75&auto=format",
       "alt": "A few people stand close in a plain room, praying with their hands on a friend's shoulders",
-      "credit": "Stock photo: Adrianna Geo, Unsplash"
+      "credit": "Stock photo: Adrianna Geo, Unsplash",
+      "season": "April and May 2027: Serve together"
+    },
+    {
+      "slug": "test-prayer-evenings",
+      "title": "Thursday Prayer Evenings",
+      "date": "2027-01-14",
+      "time": "7:00 PM",
+      "place": "Place to be decided",
+      "summary": "A few people in a living room, praying together.",
+      "kind": "Prayer",
+      "season": "January to March 2027: Pray and ask",
+      "test": true,
+      "endDate": "2027-02-25",
+      "repeats": "4 Thursdays"
+    },
+    {
+      "slug": "test-vision-table",
+      "title": "Vision Table",
+      "date": "2027-02-06",
+      "time": "4:00 PM",
+      "place": "Place to be decided",
+      "summary": "A simple meal and an honest talk about what we hope to begin.",
+      "kind": "Meal",
+      "season": "January to March 2027: Pray and ask",
+      "test": true
+    },
+    {
+      "slug": "test-learning-to-pray-for-people",
+      "title": "Learning to Pray for People",
+      "date": "2027-03-06",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "A morning to practice praying for someone and sharing Jesus simply.",
+      "kind": "Training",
+      "season": "January to March 2027: Pray and ask",
+      "test": true
+    },
+    {
+      "slug": "test-team-night-march",
+      "title": "Team Night: Are We Ready?",
+      "date": "2027-03-11",
+      "time": "7:00 PM",
+      "place": "Place to be decided",
+      "summary": "We pray, then decide together whether Night of Prayer goes ahead as planned.",
+      "kind": "Team",
+      "season": "January to March 2027: Pray and ask",
+      "test": true
+    },
+    {
+      "slug": "test-good-friday-prayer",
+      "title": "Good Friday Prayer and Communion",
+      "date": "2027-03-26",
+      "time": "7:00 PM",
+      "place": "Place to be decided",
+      "summary": "A quiet evening to remember the cross.",
+      "kind": "Prayer",
+      "season": "January to March 2027: Pray and ask",
+      "test": true
+    },
+    {
+      "slug": "test-team-morning-april",
+      "title": "Team Morning: Getting Ready",
+      "date": "2027-04-10",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Everyone helping with Night of Prayer picks a job and prays together.",
+      "kind": "Team",
+      "season": "April and May 2027: Serve together",
+      "test": true
+    },
+    {
+      "slug": "test-diaper-packing-day",
+      "title": "Diaper Packing Day",
+      "date": "2027-04-24",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Help sort and pack diapers for local moms.",
+      "kind": "Outreach",
+      "season": "April and May 2027: Serve together",
+      "test": true
+    },
+    {
+      "slug": "test-prayer-evening-may",
+      "title": "Prayer Evening: What Now?",
+      "date": "2027-05-13",
+      "time": "7:00 PM",
+      "place": "Place to be decided",
+      "summary": "For anyone who came to Night of Prayer and wants to keep going.",
+      "kind": "Prayer",
+      "season": "April and May 2027: Serve together",
+      "test": true
+    },
+    {
+      "slug": "test-prayer-evening-june",
+      "title": "June Prayer Evening",
+      "date": "2027-06-03",
+      "time": "7:00 PM",
+      "place": "Place to be decided",
+      "summary": "One evening of prayer before the summer break.",
+      "kind": "Prayer",
+      "season": "June and July 2027: Share a table, then rest",
+      "test": true
+    },
+    {
+      "slug": "test-summer-table",
+      "title": "Summer Table",
+      "date": "2027-06-13",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, stories and time to get to know one another.",
+      "kind": "Meal",
+      "season": "June and July 2027: Share a table, then rest",
+      "test": true
+    },
+    {
+      "slug": "test-team-morning-june",
+      "title": "Team Morning: Looking Back",
+      "date": "2027-06-26",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "What did we learn, and what should we do next?",
+      "kind": "Team",
+      "season": "June and July 2027: Share a table, then rest",
+      "test": true
+    },
+    {
+      "slug": "test-back-to-school-packing",
+      "title": "Back-to-School Packing",
+      "date": "2027-08-07",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Pack supplies and diapers for local families.",
+      "kind": "Outreach",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-sunday-gathering-2027",
+      "title": "Sunday Gathering: The Life of Jesus",
+      "date": "2027-08-15",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, a meal and the life of Jesus, in a small group.",
+      "kind": "Gathering",
+      "season": "August to December 2027: Gather and invite",
+      "test": true,
+      "endDate": "2027-12-05",
+      "repeats": "7 Sundays"
+    },
+    {
+      "slug": "test-luke-10-day",
+      "title": "Luke 10: Come and See Day",
+      "date": "2027-09-25",
+      "time": "9:00 AM",
+      "place": "Place to be decided",
+      "summary": "One day of prayer, serving and dinner together.",
+      "kind": "Training",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-evening-about-jesus-october",
+      "title": "An Evening About Jesus",
+      "date": "2027-10-09",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
+      "kind": "Evangelism",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-evening-about-jesus-november",
+      "title": "An Evening About Jesus",
+      "date": "2027-11-13",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
+      "kind": "Evangelism",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-thanksgiving-table",
+      "title": "Thanksgiving Table",
+      "date": "2027-11-21",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "A shared meal for anyone who would like company.",
+      "kind": "Meal",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-christmas-giving",
+      "title": "Christmas Giving Day",
+      "date": "2027-12-11",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "Pack and deliver gifts to families nearby.",
+      "kind": "Outreach",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-team-day-january",
+      "title": "Team Day: Pray and Plan",
+      "date": "2028-01-29",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "After a rest, we pray and share out the work.",
+      "kind": "Team",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-luke-10-table",
+      "title": "Luke 10 Table",
+      "date": "2028-02-02",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner and training for people who want to go further with Jesus.",
+      "kind": "Training",
+      "season": "January to April 2028: Train and send",
+      "test": true,
+      "endDate": "2028-03-01",
+      "repeats": "3 Wednesdays"
+    },
+    {
+      "slug": "test-sunday-gathering-2028",
+      "title": "Sunday Gathering: The Life of Jesus",
+      "date": "2028-02-06",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, a meal and the life of Jesus, in a small group.",
+      "kind": "Gathering",
+      "season": "January to April 2028: Train and send",
+      "test": true,
+      "endDate": "2028-04-02",
+      "repeats": "4 Sundays"
+    },
+    {
+      "slug": "test-evening-about-jesus-february",
+      "title": "An Evening About Jesus",
+      "date": "2028-02-12",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
+      "kind": "Evangelism",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-team-morning-march",
+      "title": "Team Morning: Supper Plans",
+      "date": "2028-03-04",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "We decide how big the Good Friday supper should be.",
+      "kind": "Team",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-serve-and-invite",
+      "title": "Serve and Invite",
+      "date": "2028-03-25",
+      "time": "10:00 AM",
+      "place": "Place to be decided",
+      "summary": "A morning of serving neighbors and inviting them to supper.",
+      "kind": "Outreach",
+      "season": "January to April 2028: Train and send",
+      "test": true
+    },
+    {
+      "slug": "test-easter-evening",
+      "title": "Easter Evening Together",
+      "date": "2028-04-16",
+      "time": "5:00 PM",
+      "place": "Place to be decided",
+      "summary": "A simple meal, worship and thanks on Easter evening.",
+      "kind": "Gathering",
+      "season": "January to April 2028: Train and send",
+      "test": true
     }
   ]
 }
