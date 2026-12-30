@@ -13,7 +13,7 @@ csi-include[src$="header.html"] {
   background: var(--paper);
 }
 .dark-header csi-include[src$="header.html"] { background: var(--ink); }
-.page-home csi-include[src$="header.html"] {
+:is(.page-home, .header-over-photo) csi-include[src$="header.html"] {
   margin-bottom: calc(var(--header-h) * -1);
   background: transparent;
 }
@@ -53,19 +53,20 @@ csi-include[src$="header.html"] {
 
 .menu-toggle, .header-give, .site-nav__home, .site-nav__map, .site-nav__line, .site-nav__foot { display: none; }
 
-/* Light-on-dark header: over the home page opening, and on video stories */
+/* Light-on-dark header: over the home page opening, over the photo on written
+   stories (body class "header-over-photo"), and on video stories */
 .dark-header .site-header { background: var(--ink); color: var(--paper); border-color: var(--ink-2); }
-.page-home:not(.past-opening) .site-header {
-  background: linear-gradient(rgb(20 18 16 / 0.75), rgb(20 18 16 / 0));
+:is(.page-home, .header-over-photo):not(.past-opening) .site-header {
+  background: linear-gradient(rgb(20 18 16 / 0.75), rgb(20 18 16 / 0)) border-box;
   color: var(--paper);
   border-color: transparent;
 }
 .dark-header .brand .brand__on-ink,
-.page-home:not(.past-opening) .brand .brand__on-ink { display: block; }
+:is(.page-home, .header-over-photo):not(.past-opening) .brand .brand__on-ink { display: block; }
 .dark-header .brand .brand__on-paper,
-.page-home:not(.past-opening) .brand .brand__on-paper { display: none; }
+:is(.page-home, .header-over-photo):not(.past-opening) .brand .brand__on-paper { display: none; }
 .dark-header .site-header :focus-visible,
-.page-home:not(.past-opening) .site-header :focus-visible { outline-color: var(--paper); }
+:is(.page-home, .header-over-photo):not(.past-opening) .site-header :focus-visible { outline-color: var(--paper); }
 
 /* Phone and tablet menu ----------------------------------------------------
    A dark panel drops with a curved edge, the links roll up one at a time, a
@@ -231,7 +232,7 @@ csi-include[src$="header.html"] {
 /* If the shared header cannot load, a simple menu shows instead */
 .nav-fallback { display: flex; gap: 1.25rem; overflow-x: auto; padding: 1.25rem var(--gutter); font-weight: 700; }
 .nav-fallback a { white-space: nowrap; }
-.page-home:not(.past-opening) .nav-fallback, .dark-header .nav-fallback { color: var(--paper); }
+:is(.page-home, .header-over-photo):not(.past-opening) .nav-fallback, .dark-header .nav-fallback { color: var(--paper); }
 
 /* Buttons and links --------------------------------------------------------- */
 .button {

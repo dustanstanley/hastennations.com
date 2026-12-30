@@ -31,7 +31,7 @@
 
 /* Title, subtitle and date sit on the story's photo. To move the photo so faces
    stay clear of the words, set --focus on .story-hero, for example "50% 20%". */
-.story-hero { position: relative; display: grid; min-height: min(100svh - var(--header-h), 58rem); background: var(--ink); color: var(--paper); }
+.story-hero { position: relative; display: grid; min-height: min(100svh, 62rem); background: var(--ink); color: var(--paper); }
 .story-hero > * { grid-area: 1 / 1; min-width: 0; }
 .story-hero .dispatch-photo { position: relative; max-width: none; width: 100%; margin: 0; }
 .story-hero .photo__frame { position: absolute; inset: 0; }
@@ -42,6 +42,17 @@
   inset: 0;
   background: linear-gradient(to top, rgb(20 18 16 / 0.94) 0%, rgb(20 18 16 / 0.8) 34%, rgb(20 18 16 / 0.42) 62%, rgb(20 18 16 / 0.05) 100%);
 }
+/* The slight shadow that keeps the white menu and logo readable on any photo */
+.story-hero::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0 0 auto;
+  height: calc(var(--header-h) * 2.25);
+  background: linear-gradient(rgb(20 18 16 / 0.72), rgb(20 18 16 / 0.5) 45%, rgb(20 18 16 / 0));
+  pointer-events: none;
+}
+.header-over-photo:not(.past-opening) .site-header { background: transparent; }
 .story-hero .dispatch-head { position: relative; z-index: 3; align-self: end; width: 100%; padding-block: 42svh clamp(1.75rem, 4vw, 3.5rem); }
 .story-hero .dispatch-head__meta { margin: var(--space-3) 0 0; padding-block: 0.8rem 0; border-block: var(--line) solid var(--paper); border-bottom: 0; justify-content: flex-start; }
 .story-hero h1 { max-width: 18ch; font-size: clamp(2.1rem, 1.2rem + 4vw, 5.5rem); }

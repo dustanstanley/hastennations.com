@@ -33,13 +33,15 @@
   desktop.addEventListener('change', function () { if (menuIsOpen()) setMenu(false); });
   window.addEventListener('pageshow', function (event) { if (event.persisted && menuIsOpen()) setMenu(false); });
 
-  /* Home page: the header gets its paper color once the opening has gone by ---- */
-  var opening = document.querySelector('.opening');
+  /* The see-through header turns paper once the home page opening has gone by,
+     or, on written stories, when the title reaches it ---- */
+  var title = document.querySelector('.header-over-photo .story-hero h1');
+  var opening = title || document.querySelector('.opening');
   if (opening) {
     var queued = false;
     var check = function () {
       queued = false;
-      document.body.classList.toggle('past-opening', opening.getBoundingClientRect().bottom <= 72);
+      document.body.classList.toggle('past-opening', (title ? title.getBoundingClientRect().top : opening.getBoundingClientRect().bottom) <= 72);
     };
     var queue = function () { if (!queued) { queued = true; requestAnimationFrame(check); } };
     window.addEventListener('scroll', queue, { passive: true });
