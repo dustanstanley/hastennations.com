@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hasten Nations//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-1@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270805T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-2@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270812T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-3@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270819T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-4@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270826T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-5@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270902T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-6@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270909T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-7@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270916T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-8@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270923T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-9@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270930T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-10@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271007T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-11@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271014T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-12@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271021T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-13@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271028T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-14@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271104T233000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-15@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271112T003000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-16@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271119T003000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-17@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271203T003000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-18@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271210T003000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+BEGIN:VEVENT
+UID:test-thursdays-fall-2027-19@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20271217T003000Z
+SUMMARY:TEST: Thursdays: Eat, Study, Pray
+DESCRIPTION:Test event. Not a real date.
+END:VEVENT
+END:VCALENDAR

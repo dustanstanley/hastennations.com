@@ -7,7 +7,7 @@ BEGIN:VEVENT
 UID:test-serve-and-invite-1@hastennations.com
 DTSTAMP:20261230T000000Z
 DTSTART:20280325T150000Z
-SUMMARY:TEST: Serve and Invite
+SUMMARY:TEST: Good Friday Invite Day
 DESCRIPTION:Test event. Not a real date.
 END:VEVENT
 END:VCALENDAR

@@ -233,6 +233,7 @@
 .event-page__facts { display: grid; grid-template-columns: 2fr 3fr; gap: 1.5rem; margin: 1.75rem 0 0; padding-top: 1.25rem; border-top: var(--line) solid var(--ink); }
 .event-page__facts dt { font-family: var(--font-display); font-size: 1.5rem; line-height: 1; color: var(--green); }
 .event-page__facts dd { margin: 0.5rem 0 0; font-weight: 700; }
+.event-page__facts .event-page__dates { font-weight: 400; }
 .event-page__calendar { margin-top: 1.5rem; }
 .event-page > .actions { margin-top: 0; }
 .event-page__calendar summary { cursor: pointer; list-style: none; }
