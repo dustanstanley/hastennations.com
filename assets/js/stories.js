@@ -139,6 +139,9 @@
     if (!target || !form) return;
     var topicBox = form.querySelector('[data-topics]');
     var count = document.querySelector('[data-count]');
+    var more = document.querySelector('[data-more]');
+    var step = 13;
+    var limit = step;
 
     loadStories().then(function (stories) {
       var topics = stories.map(function (s) { return s.topic; }).filter(function (t, i, all) { return t && all.indexOf(t) === i; });
@@ -167,9 +170,20 @@
         });
         press('data-type', state.type);
         press('data-topic', state.topic);
-        fill(target, shown);
+        fill(target, shown.slice(0, limit));
+        if (more) more.hidden = shown.length <= limit;
         count.textContent = shown.length === 0 ? 'Nothing here yet. Try another choice.' :
-          shown.length === 1 ? 'Showing 1 story' : 'Showing ' + shown.length + ' stories';
+          shown.length === 1 ? '1 story' : shown.length + ' stories, newest first';
+      }
+
+      if (more) {
+        more.addEventListener('click', function () {
+          var first = limit;
+          limit += step - 1;
+          draw();
+          var next = target.children[first] && target.children[first].querySelector('a');
+          if (next) next.focus({ preventScroll: true });
+        });
       }
 
       form.addEventListener('click', function (event) {
@@ -177,6 +191,7 @@
         if (!button) return;
         if (button.hasAttribute('data-type')) state.type = button.getAttribute('data-type');
         if (button.hasAttribute('data-topic')) state.topic = button.getAttribute('data-topic');
+        limit = step;
         var next = new URLSearchParams();
         if (state.type) next.set('type', state.type);
         if (state.topic) next.set('topic', state.topic);
