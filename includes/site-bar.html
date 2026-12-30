@@ -1,0 +1,25 @@
+<!-- THE CONNECTING BAR: the same strip on every Hasten site. It needs no other file, so it can be pasted anywhere.
+     At launch: change the four addresses below, and the four in each page's <noscript> copy (search for "hn-bar-fallback").
+     To underline the site you are on, put data-hn-site on that site's <html> tag: nations, nepal, houston or babies. With none, Hasten Nations is underlined. -->
+<style>
+  .hn-bar { box-sizing: border-box; display: flex; height: 2.25rem; margin: 0; padding: 0; overflow: auto hidden; scrollbar-width: none; background: #141210; color: #e9e8e1; font: 600 0.75rem/1 "Libre Franklin", "Franklin Gothic Book", Arial, sans-serif; letter-spacing: 0; }
+  .hn-bar a { box-sizing: border-box; display: flex; flex: 1 0 auto; align-items: center; justify-content: center; height: 100%; margin: 0; padding: 0 0.3rem; color: inherit; text-decoration: none; white-space: nowrap; }
+  .hn-bar a + a { border-left: 1px solid #6b655c; }
+  .hn-bar a:hover,
+  html:not([data-hn-site]) .hn-bar a[data-hn-site="nations"],
+  html[data-hn-site="nations"] .hn-bar a[data-hn-site="nations"],
+  html[data-hn-site="nepal"] .hn-bar a[data-hn-site="nepal"],
+  html[data-hn-site="houston"] .hn-bar a[data-hn-site="houston"],
+  html[data-hn-site="babies"] .hn-bar a[data-hn-site="babies"] { text-decoration: underline #d8b384 3px; text-underline-offset: 0.4em; }
+  .hn-bar a:focus-visible { outline: 3px solid #e9e8e1; outline-offset: -4px; }
+  @media (min-width: 40rem) {
+    .hn-bar { padding: 0 calc(var(--gutter, 1.25rem) - 1rem); font-size: 0.875rem; }
+    .hn-bar a { flex-grow: 0; padding: 0 1rem; }
+  }
+</style>
+<nav class="hn-bar" aria-label="Hasten Nations sites">
+  <a data-hn-site="nations" href="https://dustanstanley.github.io/hastennations.com/">Hasten Nations</a>
+  <a data-hn-site="nepal" href="https://dustanstanley.github.io/hastennations.com/work/#nepal">Nepal</a>
+  <a data-hn-site="houston" href="https://dustanstanley.github.io/hastennations.com/houston/">Houston</a>
+  <a data-hn-site="babies" href="https://dustanstanley.github.io/hastennations.com/save-my-babies/">Save My Babies</a>
+</nav>

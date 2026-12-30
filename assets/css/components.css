@@ -4,6 +4,16 @@
 csi-include { display: block; }
 csi-include:not([data-state]) { min-height: 20rem; }
 
+/* The connecting bar above the header. Its own look lives in includes/site-bar.html.
+   It scrolls away; the header below it stays. Keep --bar-h the same as its height there. */
+:root { --bar-h: 2.25rem; }
+csi-include[src$="site-bar.html"] { height: var(--bar-h); min-height: 0; overflow: clip; background: var(--ink); color: var(--paper); }
+/* The plain links, if the bar cannot load */
+.hn-bar-fallback { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; height: 100%; padding-inline: 0.5rem; overflow-x: auto; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+.hn-bar-fallback a { display: flex; align-items: center; height: 100%; }
+.hn-bar-fallback :focus-visible { outline: 3px solid var(--paper); outline-offset: -3px; }
+@media (min-width: 40rem) { .hn-bar-fallback { justify-content: flex-start; gap: 2rem; padding-inline: var(--gutter); font-size: 0.875rem; } }
+
 csi-include[src$="header.html"] {
   position: sticky;
   z-index: 50;
@@ -135,7 +145,8 @@ csi-include[src$="header.html"] {
     align-items: center;
     overflow: hidden auto;
     overscroll-behavior: contain;
-    padding: calc(var(--header-h) + 1rem) var(--gutter) max(1.25rem, env(safe-area-inset-bottom));
+    /* Room for the connecting bar too: at the top of a page the header sits below it */
+    padding: calc(var(--bar-h) + var(--header-h) + 1rem) var(--gutter) max(1.25rem, env(safe-area-inset-bottom));
     background: var(--ink);
     color: var(--paper);
     text-align: center;

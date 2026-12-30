@@ -20,7 +20,9 @@
   background: linear-gradient(to top, rgb(20 18 16 / 0.86) 0%, rgb(20 18 16 / 0.5) 45%, rgb(20 18 16 / 0) 85%);
 }
 .opening__shade::after { content: ""; position: absolute; inset: 0; background: var(--grain); mix-blend-mode: overlay; opacity: var(--grain-strength); }
-.opening__text { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: clamp(1.75rem, 5svh, 3.5rem); }
+/* The connecting bar pushes the opening down, so the words sit that much higher.
+   The photo keeps its full height, or a black strip would show while it is pinned. */
+.opening__text { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: calc(clamp(1.75rem, 5svh, 3.5rem) + var(--bar-h, 0rem)); }
 .opening h1 { font-size: var(--size-opening); line-height: 1; letter-spacing: -0.02em; text-shadow: 0.035em 0.025em 0 var(--clay); }
 .opening__line { display: block; white-space: nowrap; }
 .opening__line small, .opening__line b { display: block; font-weight: 400; }

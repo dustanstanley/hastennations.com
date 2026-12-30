@@ -2,7 +2,10 @@
    story--text is a printed dispatch. story--video is a projector in a dark room. */
 
 /* TEXT STORIES -------------------------------------------------------------------- */
-.progress { position: fixed; z-index: 51; top: calc(var(--header-h) - var(--line)); left: 0; right: 0; height: var(--line); pointer-events: none; }
+/* Sticks to the header's bottom edge, even while the connecting bar is still showing.
+   The margins cancel out, so it takes up no room. */
+.progress { position: sticky; z-index: 51; top: calc(var(--header-h) - var(--line)); height: var(--line); margin-top: calc(var(--line) * -1); pointer-events: none; }
+.header-over-photo .progress { margin-block: calc(var(--header-h) - var(--line)) calc(var(--header-h) * -1); }
 .progress__bar { display: block; height: 100%; background: var(--clay); transform: scaleX(0); transform-origin: 0 50%; }
 
 .dispatch-head { padding-block: clamp(2rem, 5vw, 4rem) var(--space-4); }
@@ -31,7 +34,7 @@
 
 /* Title, subtitle and date sit on the story's photo. To move the photo so faces
    stay clear of the words, set --focus on .story-hero, for example "50% 20%". */
-.story-hero { position: relative; display: grid; min-height: min(100svh, 62rem); background: var(--ink); color: var(--paper); }
+.story-hero { position: relative; display: grid; min-height: min(100svh - var(--bar-h, 0rem), 62rem); background: var(--ink); color: var(--paper); }
 .story-hero > * { grid-area: 1 / 1; min-width: 0; }
 .story-hero .dispatch-photo { position: relative; max-width: none; width: 100%; margin: 0; }
 .story-hero .photo__frame { position: absolute; inset: 0; }
@@ -136,7 +139,7 @@
   clip-path: polygon(48.5% 0, 51.5% 0, 100% 100%, 0 100%);
 }
 .cinema__screen { width: min(100%, 100rem); margin-inline: auto; }
-@media (min-width: 60rem) { .cinema__screen { width: min(100% - var(--gutter) * 2, (100svh - var(--header-h) - 11rem) * 16 / 9); } }
+@media (min-width: 60rem) { .cinema__screen { width: min(100% - var(--gutter) * 2, (100svh - var(--bar-h, 0rem) - var(--header-h) - 11rem) * 16 / 9); } }
 
 .player { position: relative; display: block; aspect-ratio: 16 / 9; overflow: clip; background: #000; }
 .cinema__screen .player { box-shadow: 0 0 9rem rgb(233 232 225 / 0.16); }
