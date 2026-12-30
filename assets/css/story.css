@@ -70,6 +70,11 @@
 .story-hero--faces .dispatch-photo::after { background: linear-gradient(to top, var(--ink) 34%, rgb(20 18 16 / 0.55) 46%, rgb(20 18 16 / 0) 62%); }
 .story-hero--faces h1 { max-width: 26ch; font-size: clamp(1.8rem, 1.2rem + 2.5vw, 3.75rem); }
 
+/* Covers that are mostly words: show the whole graphic on a phone instead of cropping it */
+@media (max-width: 47.99rem) {
+  .story-hero--graphic .photo__frame img { object-fit: contain; object-position: 50% 45%; }
+}
+
 /* For a story with no photo: a big word or number on green */
 .dispatch-type {
   display: grid;
