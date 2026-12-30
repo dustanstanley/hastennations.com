@@ -200,19 +200,32 @@
 .event h3 a { text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
 
-/* An event's own page */
-.event-page { padding-bottom: var(--space-6); }
-.event-page__past { margin-top: var(--space-4); font-weight: 700; }
-.event-page__body { display: grid; gap: var(--space-4) 3rem; padding-block: var(--space-4); border-top: var(--line) solid var(--ink); }
+/* An event's own page. The photo is a square with the title on top of it */
+.event-page { display: grid; gap: var(--space-4) 3rem; padding-block: var(--space-4) var(--space-6); }
+.event-page__past { font-weight: 700; }
+.event-hero { position: relative; display: grid; align-items: end; aspect-ratio: 1; overflow: clip; background: var(--ink); color: var(--paper); }
+.event-hero > * { grid-area: 1 / 1; min-width: 0; }
+.event-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: var(--film-color); }
+.event-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(20 18 16 / 0.92) 0%, rgb(20 18 16 / 0.72) 32%, rgb(20 18 16 / 0.1) 70%); }
+/* When the title would cover people: the photo fills the top and fades out below them */
+.event-hero--faces img { height: 68%; }
+.event-hero--faces::after { background: linear-gradient(to top, var(--ink) 32%, rgb(20 18 16 / 0.5) 48%, rgb(20 18 16 / 0) 64%); }
+.event-hero__words { position: relative; z-index: 1; padding: clamp(1.25rem, 4vw, 2.25rem); }
+.event-hero h1 { font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.75rem); }
+.event-hero .lead { margin-top: 0.75rem; }
+.event-hero__credit { margin-top: 0.5rem; font-size: var(--size-small); color: var(--soft); }
 .event-page__facts { display: grid; gap: var(--space-3); align-content: start; margin: 0; }
-.event-page__facts dt { font-family: var(--font-display); font-size: 1.5rem; color: var(--green); }
-.event-page__facts dd { margin: 0.35rem 0 0; font-weight: 700; }
+.event-page__facts dt { font-family: var(--font-display); font-size: 1.5rem; line-height: 1; color: var(--green); }
+.event-page__facts dd { margin: 0.5rem 0 0; font-weight: 700; }
 .event-page__calendar { margin-top: var(--space-3); }
 .event-page__calendar p { margin-top: 0.9rem; }
 .event-page__text { max-width: var(--measure); font-size: 1.15rem; }
 .event-page__text > * + * { margin-top: 1rem; }
 .event-page__text h2 { margin-top: var(--space-4); font-size: 1.75rem; }
-@media (min-width: 60rem) { .event-page__body { grid-template-columns: 5fr 7fr; } }
+@media (min-width: 60rem) {
+  .event-page { grid-template-columns: 1fr 1fr; }
+  .event-page__past, .event-page__text, .event-page > .actions { grid-column: 1 / -1; }
+}
 .no-events { padding-block: var(--space-4) var(--space-6); }
 .no-events .copy { margin-top: var(--space-3); }
 /* On phones the end chairs are cropped off so the table stays big enough to read */
