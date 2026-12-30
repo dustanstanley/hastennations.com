@@ -78,83 +78,6 @@
       "repeats": "17 Thursdays"
     },
     {
-      "slug": "test-team-dinner",
-      "title": "Team Dinner",
-      "date": "2027-01-21",
-      "time": "6:30 PM",
-      "place": "Place to be decided",
-      "summary": "Dinner, stories and why we are here.",
-      "kind": "Team building",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-team-night-february",
-      "title": "Team Night: Games and Practice",
-      "date": "2027-02-11",
-      "time": "6:30 PM",
-      "place": "Place to be decided",
-      "summary": "Dinner, a few games, and practice starting real conversations.",
-      "kind": "Team building",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-team-night-march",
-      "title": "Team Night: Are We Ready?",
-      "date": "2027-03-11",
-      "time": "6:30 PM",
-      "place": "Place to be decided",
-      "summary": "Dinner, prayer and an honest look at Night of Prayer.",
-      "kind": "Team building",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-team-night-april",
-      "title": "Team Night: Everyone Has a Job",
-      "date": "2027-04-08",
-      "time": "6:30 PM",
-      "place": "Place to be decided",
-      "summary": "We walk through Night of Prayer from start to finish.",
-      "kind": "Team building",
-      "season": "April and May 2027: Night of Prayer, then Thursdays",
-      "test": true
-    },
-    {
-      "slug": "test-meet-your-neighbors",
-      "title": "Meet Your Neighbors",
-      "date": "2027-01-30",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Go out in pairs, listen well and offer to pray.",
-      "kind": "Last Saturday",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-invite-day-february",
-      "title": "Invite Day",
-      "date": "2027-02-27",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve a neighbor, share Jesus and make a personal invitation.",
-      "kind": "Last Saturday",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-easter-invite-day",
-      "title": "Easter Invite Day",
-      "date": "2027-03-20",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve, share and invite people to our Easter table.",
-      "kind": "Last Saturday",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
       "slug": "test-easter-table-2027",
       "title": "Easter Table",
       "date": "2027-03-28",
@@ -162,18 +85,7 @@
       "place": "Place to be decided",
       "summary": "An Easter dinner for anyone who would like company.",
       "kind": "Holiday",
-      "season": "January to March 2027: Build a team",
-      "test": true
-    },
-    {
-      "slug": "test-diaper-packing-day",
-      "title": "Diaper Packing Day",
-      "date": "2027-04-24",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Pack diapers for local moms, and invite people to Night of Prayer.",
-      "kind": "Last Saturday",
-      "season": "April and May 2027: Night of Prayer, then Thursdays",
+      "season": "February and March 2027: Build a team",
       "test": true
     },
     {
@@ -188,17 +100,6 @@
       "test": true
     },
     {
-      "slug": "test-cold-water-saturday",
-      "title": "Cold Water Saturday",
-      "date": "2027-06-26",
-      "time": "9:00 AM",
-      "place": "Place to be decided",
-      "summary": "Hand out cold water, listen and pray with people.",
-      "kind": "Last Saturday",
-      "season": "June and July 2027: Keep the table going",
-      "test": true
-    },
-    {
       "slug": "test-first-day-moms-hangout",
       "title": "First Day of School Moms Hangout",
       "date": "2027-08-11",
@@ -206,17 +107,6 @@
       "place": "Klein ISD area, place to be decided",
       "summary": "Coffee and company after the first drop-off.",
       "kind": "Moms",
-      "season": "August to December 2027: Gather and invite",
-      "test": true
-    },
-    {
-      "slug": "test-welcome-saturday",
-      "title": "Welcome Saturday",
-      "date": "2027-08-28",
-      "time": "9:00 AM",
-      "place": "Place to be decided",
-      "summary": "Meet people who are new to the area and make them feel welcome.",
-      "kind": "Last Saturday",
       "season": "August to December 2027: Gather and invite",
       "test": true
     },
@@ -243,17 +133,6 @@
       "test": true
     },
     {
-      "slug": "test-evening-about-jesus-october",
-      "title": "An Evening About Jesus",
-      "date": "2027-10-30",
-      "time": "6:00 PM",
-      "place": "Place to be decided",
-      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
-      "kind": "Last Saturday",
-      "season": "August to December 2027: Gather and invite",
-      "test": true
-    },
-    {
       "slug": "test-thanksgiving-table",
       "title": "Thanksgiving Table",
       "date": "2027-11-21",
@@ -261,17 +140,6 @@
       "place": "Place to be decided",
       "summary": "A shared meal for anyone who would like company.",
       "kind": "Holiday",
-      "season": "August to December 2027: Gather and invite",
-      "test": true
-    },
-    {
-      "slug": "test-christmas-giving",
-      "title": "Christmas Giving Outreach",
-      "date": "2027-11-27",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Pack and deliver Christmas gifts to families nearby.",
-      "kind": "Last Saturday",
       "season": "August to December 2027: Gather and invite",
       "test": true
     },
@@ -295,39 +163,6 @@
       "summary": "Food, thanks and prayer as one year ends and another begins.",
       "kind": "Holiday",
       "season": "August to December 2027: Gather and invite",
-      "test": true
-    },
-    {
-      "slug": "test-new-year-invite-day",
-      "title": "New Year Invite Day",
-      "date": "2028-01-29",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve a neighbor, share Jesus and invite someone to dinner.",
-      "kind": "Last Saturday",
-      "season": "January to April 2028: Train and send",
-      "test": true
-    },
-    {
-      "slug": "test-evening-about-jesus-february",
-      "title": "An Evening About Jesus",
-      "date": "2028-02-26",
-      "time": "6:00 PM",
-      "place": "Place to be decided",
-      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
-      "kind": "Last Saturday",
-      "season": "January to April 2028: Train and send",
-      "test": true
-    },
-    {
-      "slug": "test-serve-and-invite",
-      "title": "Good Friday Invite Day",
-      "date": "2028-03-25",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve neighbors and invite them to the Good Friday supper.",
-      "kind": "Last Saturday",
-      "season": "January to April 2028: Train and send",
       "test": true
     },
     {
@@ -390,28 +225,6 @@
       "repeats": "13 Sundays"
     },
     {
-      "slug": "test-invite-day-may-2028",
-      "title": "Invite Day",
-      "date": "2028-05-20",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Serve neighbors, share Jesus and invite people to Sunday.",
-      "kind": "Last Saturday",
-      "season": "May to July 2028: Sundays begin",
-      "test": true
-    },
-    {
-      "slug": "test-cold-water-saturday-2028",
-      "title": "Cold Water Saturday",
-      "date": "2028-06-24",
-      "time": "9:00 AM",
-      "place": "Place to be decided",
-      "summary": "Hand out cold water, listen and pray with people.",
-      "kind": "Last Saturday",
-      "season": "May to July 2028: Sundays begin",
-      "test": true
-    },
-    {
       "slug": "test-sundays-fall-2028",
       "title": "Sunday Services",
       "date": "2028-08-06",
@@ -449,45 +262,12 @@
       "test": true
     },
     {
-      "slug": "test-welcome-saturday-2028",
-      "title": "Welcome Saturday",
-      "date": "2028-08-26",
-      "time": "9:00 AM",
-      "place": "Place to be decided",
-      "summary": "Meet people who are new to the area and make them feel welcome.",
-      "kind": "Last Saturday",
-      "season": "August to December 2028: Grow steady",
-      "test": true
-    },
-    {
       "slug": "test-luke-10-day-2028",
       "title": "Luke 10: Come and See Day",
       "date": "2028-09-30",
       "time": "9:00 AM",
       "place": "Place to be decided",
       "summary": "One day of prayer, serving, sharing Jesus and dinner together.",
-      "kind": "Last Saturday",
-      "season": "August to December 2028: Grow steady",
-      "test": true
-    },
-    {
-      "slug": "test-evening-about-jesus-2028",
-      "title": "An Evening About Jesus",
-      "date": "2028-10-28",
-      "time": "6:00 PM",
-      "place": "Place to be decided",
-      "summary": "Worship, a story of a changed life and an invitation to follow Jesus.",
-      "kind": "Last Saturday",
-      "season": "August to December 2028: Grow steady",
-      "test": true
-    },
-    {
-      "slug": "test-christmas-giving-2028",
-      "title": "Christmas Giving Outreach",
-      "date": "2028-11-25",
-      "time": "10:00 AM",
-      "place": "Place to be decided",
-      "summary": "Pack and deliver Christmas gifts to families nearby.",
       "kind": "Last Saturday",
       "season": "August to December 2028: Grow steady",
       "test": true
@@ -511,6 +291,137 @@
       "place": "Place to be decided",
       "summary": "Food, carols and the story of Jesus' birth.",
       "kind": "Holiday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-first-team-night",
+      "title": "First Team Night",
+      "date": "2027-02-11",
+      "time": "6:30 PM",
+      "place": "Place to be decided",
+      "summary": "Dinner, stories and why we are here.",
+      "kind": "Team night",
+      "season": "February and March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-saturday-team-night-february",
+      "title": "Saturday Team Night",
+      "date": "2027-02-27",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "A small night of worship and prayer, and practice praying for people.",
+      "kind": "Last Saturday",
+      "season": "February and March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-saturday-team-night-march",
+      "title": "Saturday Team Night: Are We Ready?",
+      "date": "2027-03-20",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer and an honest look at Night of Prayer.",
+      "kind": "Last Saturday",
+      "season": "February and March 2027: Build a team",
+      "test": true
+    },
+    {
+      "slug": "test-saturday-team-night-april",
+      "title": "Saturday Team Night: Pack and Pray",
+      "date": "2027-04-24",
+      "time": "3:00 PM",
+      "place": "Place to be decided",
+      "summary": "Pack diapers, pick a job and pray for the people who will come.",
+      "kind": "Last Saturday",
+      "season": "April and May 2027: Night of Prayer, then Thursdays",
+      "test": true
+    },
+    {
+      "slug": "test-last-saturday-summer-2027",
+      "title": "Last Saturday Night",
+      "date": "2027-06-26",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, the good news of Jesus and baptisms.",
+      "kind": "Last Saturday",
+      "season": "June and July 2027: Keep the table going",
+      "test": true,
+      "endDate": "2027-07-31",
+      "repeats": "2 Saturdays"
+    },
+    {
+      "slug": "test-last-saturday-fall-2027",
+      "title": "Last Saturday Night",
+      "date": "2027-08-28",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, the good news of Jesus and baptisms.",
+      "kind": "Last Saturday",
+      "season": "August to December 2027: Gather and invite",
+      "test": true,
+      "endDate": "2027-10-30",
+      "repeats": "3 Saturdays"
+    },
+    {
+      "slug": "test-christmas-giving",
+      "title": "Christmas Giving and Prayer Night",
+      "date": "2027-11-27",
+      "time": "3:00 PM",
+      "place": "Place to be decided",
+      "summary": "Deliver Christmas gifts to families nearby, then worship and pray together.",
+      "kind": "Last Saturday",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
+      "slug": "test-last-saturday-winter-2028",
+      "title": "Last Saturday Night",
+      "date": "2028-01-29",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, the good news of Jesus and baptisms.",
+      "kind": "Last Saturday",
+      "season": "January to April 2028: Train and send",
+      "test": true,
+      "endDate": "2028-03-25",
+      "repeats": "3 Saturdays"
+    },
+    {
+      "slug": "test-last-saturday-summer-2028",
+      "title": "Last Saturday Night",
+      "date": "2028-05-20",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, the good news of Jesus and baptisms.",
+      "kind": "Last Saturday",
+      "season": "May to July 2028: Sundays begin",
+      "test": true,
+      "endDate": "2028-07-29",
+      "repeats": "3 Saturdays"
+    },
+    {
+      "slug": "test-last-saturday-fall-2028",
+      "title": "Last Saturday Night",
+      "date": "2028-08-26",
+      "time": "6:00 PM",
+      "place": "Place to be decided",
+      "summary": "Worship, prayer, the good news of Jesus and baptisms.",
+      "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true,
+      "endDate": "2028-10-28",
+      "repeats": "3 Saturdays"
+    },
+    {
+      "slug": "test-christmas-giving-2028",
+      "title": "Christmas Giving and Prayer Night",
+      "date": "2028-11-25",
+      "time": "3:00 PM",
+      "place": "Place to be decided",
+      "summary": "Deliver Christmas gifts to families nearby, then worship and pray together.",
+      "kind": "Last Saturday",
       "season": "August to December 2028: Grow steady",
       "test": true
     }
