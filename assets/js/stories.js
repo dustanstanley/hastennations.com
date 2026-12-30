@@ -219,7 +219,6 @@
     var body = make('div');
     var year = last.getFullYear() === new Date().getFullYear() ? '' : ', ' + last.getFullYear();
     var side = make('div');
-    side.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
     var src = imageUrl(item.image);
     if (src) {
       var figure = make('figure', 'photo event__photo');
@@ -240,6 +239,7 @@
     var link = make('a', '', item.title);
     link.href = root + 'events/' + item.slug + '/';
     title.appendChild(link);
+    body.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
     body.appendChild(title);
     var details = [span({ weekday: 'long' }, join[1]), item.time, item.place].filter(Boolean).join(' / ');
     body.appendChild(make('p', 'event__details', details));
