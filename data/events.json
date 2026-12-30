@@ -287,6 +287,17 @@
       "test": true
     },
     {
+      "slug": "test-new-years-eve-2027",
+      "title": "New Year's Eve: Pray in the New Year",
+      "date": "2027-12-31",
+      "time": "8:00 PM",
+      "place": "Place to be decided",
+      "summary": "Food, thanks and prayer as one year ends and another begins.",
+      "kind": "Holiday",
+      "season": "August to December 2027: Gather and invite",
+      "test": true
+    },
+    {
       "slug": "test-new-year-invite-day",
       "title": "New Year Invite Day",
       "date": "2028-01-29",
@@ -478,6 +489,17 @@
       "place": "Place to be decided",
       "summary": "Pack and deliver Christmas gifts to families nearby.",
       "kind": "Last Saturday",
+      "season": "August to December 2028: Grow steady",
+      "test": true
+    },
+    {
+      "slug": "test-new-years-eve-2028",
+      "title": "New Year's Eve: Pray in the New Year",
+      "date": "2028-12-31",
+      "time": "8:00 PM",
+      "place": "Place to be decided",
+      "summary": "Food, thanks and prayer as one year ends and another begins.",
+      "kind": "Holiday",
       "season": "August to December 2028: Grow steady",
       "test": true
     },
