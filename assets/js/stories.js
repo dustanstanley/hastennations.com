@@ -211,12 +211,14 @@
     var many = last > day;
     var join = last - day < 36 * 36e5 ? [' & ', ' and '] : [' to ', ' to '];
     function span(style, word) {
-      var first = day.toLocaleDateString('en-US', style);
-      return many ? first + word + last.toLocaleDateString('en-US', style) : first;
+      /* The no-break space keeps "May 1" on one line */
+      function show(date) { return date.toLocaleDateString('en-US', style).replace(' ', '\u00a0'); }
+      return many ? show(day) + word + show(last) : show(day);
     }
     var row = make('article', 'event');
     var body = make('div');
-    row.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0])));
+    var year = last.getFullYear() === new Date().getFullYear() ? '' : ', ' + last.getFullYear();
+    row.appendChild(make('p', 'event__date', span({ month: 'short', day: 'numeric' }, join[0]) + year));
     var title = make('h3');
     var link = make('a', '', item.title);
     link.href = root + 'events/' + item.slug + '/';
