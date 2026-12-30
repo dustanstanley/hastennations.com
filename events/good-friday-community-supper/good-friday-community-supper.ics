@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hasten Nations//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:good-friday-community-supper-2027@hastennations.com
+DTSTAMP:20261230T000000Z
+DTSTART:20270327T000000Z
+SUMMARY:Good Friday Community Supper
+LOCATION:Klein ISD Multipurpose Center\, 7500 FM 2920\, Klein\, TX 77379
+DESCRIPTION:A shared meal and the story of the cross\, with Hasten Nations.
+  Registration required.
+END:VEVENT
+END:VCALENDAR
