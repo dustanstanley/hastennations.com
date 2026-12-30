@@ -1,6 +1,17 @@
 {
   "stories": [
     {
+      "slug": "2026-a-year-of-impact-a-new-year-of-hope",
+      "type": "text",
+      "title": "2026: A Year of Impact, A New Year of Hope",
+      "summary": "What God did through Hasten Nations in 2026, and two ways to help in 2027.",
+      "date": "2026-12-29",
+      "topic": "Updates",
+      "image": "assets/img/log/2026-a-year-of-impact-a-new-year-of-hope.jpg",
+      "alt": "Fireworks drawn around the words A Year of Impact, A New Year of Hope",
+      "focus": "50% 40%"
+    },
+    {
       "slug": "christmas-love-warmth-2026",
       "type": "text",
       "title": "Christmas Love & Warmth 2026: 70 Lives Reached in Nepal",
@@ -9,6 +20,49 @@
       "topic": "Nepal",
       "image": "assets/img/christmas-2026-1.jpg",
       "alt": "A laughing Hasten Nepal team member kneels beside a long row of smiling older women, each holding a bag of new winter clothing"
+    },
+    {
+      "slug": "when-the-mountain-fell",
+      "type": "text",
+      "title": "When the Mountain Fell",
+      "summary": "A letter from the 2026 flood in Nepal, and what your giving did there.",
+      "date": "2026-09-11",
+      "topic": "Nepal",
+      "image": "https://hastennations.com/wp-content/uploads/sites/2/2026/09/nepal-relief-02-1024x576.jpg",
+      "alt": "A wide, muddy flooded river running through a green mountain valley"
+    },
+    {
+      "slug": "mission-update-from-the-floods-in-nepal",
+      "type": "text",
+      "title": "Mission Update: From the Floods in Nepal",
+      "summary": "A letter from the first four aid deliveries after the 2026 floods.",
+      "date": "2026-09-03",
+      "topic": "Nepal",
+      "image": "assets/img/log/mission-update-from-the-floods-in-nepal.jpg",
+      "alt": "A grey, flooded river valley covered in mud and debris",
+      "focus": "50% 60%"
+    },
+    {
+      "slug": "if-the-lord-calls-are-you-available-to-answer",
+      "type": "video",
+      "title": "If the Lord Calls, Are You Available to Answer?",
+      "summary": "Are you truly available when God asks you to go?",
+      "date": "2026-08-27",
+      "topic": "Faith",
+      "youtube": "-SXFP8shlFs",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "urgent-flood-relief-in-nepal",
+      "type": "text",
+      "title": "Urgent Flood Relief in Nepal",
+      "summary": "Flash floods hit Nepal in August 2026, and our team prepared to help.",
+      "date": "2026-08-26",
+      "topic": "Nepal",
+      "image": "assets/img/log/urgent-flood-relief-in-nepal.jpg",
+      "alt": "A three-story house tilted over in floodwater mud",
+      "focus": "60% 45%"
     },
     {
       "slug": "theres-room-for-you",
@@ -22,6 +76,17 @@
       "alt": ""
     },
     {
+      "slug": "partner-update-august-2026",
+      "type": "video",
+      "title": "Partner Update – August 2026",
+      "summary": "Family news, ministry updates and what we believe God is putting in front of us next.",
+      "date": "2026-08-19",
+      "topic": "Updates",
+      "youtube": "lZbx7cLU4QU",
+      "image": "",
+      "alt": ""
+    },
+    {
       "slug": "what-does-john-1-mean",
       "type": "video",
       "title": "What Does John 1 Actually Mean? The Word, the Light, and Who Jesus Really Is",
@@ -31,6 +96,83 @@
       "youtube": "5WI1eGTaqII",
       "image": "",
       "alt": ""
+    },
+    {
+      "slug": "my-testimony-from-a-dark-pit-to-the-nations",
+      "type": "video",
+      "title": "My Testimony: From a Dark Pit to the Nations",
+      "summary": "A marble, a pier on the Gulf Coast and the most honest prayer Dustan had ever prayed.",
+      "date": "2026-04-01",
+      "topic": "Faith",
+      "youtube": "c2r234qmb4I",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "360-kids-three-locations-and-a-vision-that-is-just-getting-started",
+      "type": "video",
+      "title": "360 Kids, Three Locations, and a Vision That Is Just Getting Started",
+      "summary": "Backpacks and school supplies for more than 360 children.",
+      "date": "2026-03-20",
+      "topic": "Nepal",
+      "youtube": "kspLc76pVLc",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "graduation-in-kathmandu",
+      "type": "video",
+      "title": "Look Like Jesus!",
+      "summary": "A graduation in Nepal, and a call to build lives that look like Jesus.",
+      "date": "2026-01-31",
+      "topic": "Nepal",
+      "youtube": "P22k3NzJq0M",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "happy-early-new-year-woo-hoo",
+      "type": "text",
+      "title": "Happy Early New Year! Woo Hoo!",
+      "summary": "The winter outreaches are fully funded. Thank you!",
+      "date": "2025-12-30",
+      "topic": "Updates",
+      "image": "assets/img/log/happy-early-new-year-woo-hoo.jpg",
+      "alt": "Fireworks over a mountain town at night",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "nepal-christmas-outreach-2025",
+      "type": "video",
+      "title": "Nepal Christmas Outreach 2025",
+      "summary": "Darlene shares about the 2025 Christmas outreach in Nepal.",
+      "date": "2025-12-12",
+      "topic": "Nepal",
+      "youtube": "at198ZzkHTM",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "video-update-from-darlene",
+      "type": "text",
+      "title": "Video Update from Darlene",
+      "summary": "A video update from Darlene, November 2025.",
+      "date": "2025-11-22",
+      "topic": "Updates",
+      "image": "assets/img/log/video-update-from-darlene.jpg",
+      "alt": "Darlene Stanley speaking to the camera",
+      "focus": "50% 35%"
+    },
+    {
+      "slug": "a-home-built-for-orphans-in-the-jungle-of-nepal",
+      "type": "text",
+      "title": "A Home Built for Orphans in the Jungle of Nepal",
+      "summary": "A church in the jungle started a home for orphans. Our partners helped finish it.",
+      "date": "2025-11-11",
+      "topic": "Nepal",
+      "image": "assets/img/log/a-home-built-for-orphans-in-the-jungle-o.jpg",
+      "alt": "A long green building with a blue roof beside the forest",
+      "focus": "50% 40%"
     },
     {
       "slug": "multiplication-in-ghana",
@@ -164,6 +306,17 @@
       "alt": ""
     },
     {
+      "slug": "prepare-the-way-2025",
+      "type": "text",
+      "title": "Prepare the Way!",
+      "summary": "The Great Commission is the mission of the whole church.",
+      "date": "2025-01-08",
+      "topic": "The nations",
+      "image": "assets/img/log/prepare-the-way-2025.jpg",
+      "alt": "People sitting on mats under a large tree, listening to a speaker",
+      "focus": "50% 60%"
+    },
+    {
       "slug": "happy-new-year",
       "type": "video",
       "title": "Happy New Year!",
@@ -171,6 +324,39 @@
       "date": "2024-12-31",
       "topic": "Updates",
       "youtube": "PwJ4pg66sqk",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "2024-in-a-few-pictures",
+      "type": "text",
+      "title": "2024 in a Few Pictures",
+      "summary": "New believers, a third home and a new kitchen: 2024 in pictures.",
+      "date": "2024-12-30",
+      "topic": "Updates",
+      "image": "assets/img/log/2024-in-a-few-pictures.jpg",
+      "alt": "A collage of ministry photos behind the number 2024",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "2024-end-of-year-partner-letter",
+      "type": "text",
+      "title": "2024 End-of-Year Partner Letter",
+      "summary": "In-seasons, out-of-seasons and the biggest lesson of 2024.",
+      "date": "2024-12-27",
+      "topic": "Updates",
+      "image": "assets/img/log/2024-end-of-year-partner-letter.jpg",
+      "alt": "Photos of the Stanley family in the autumn woods",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "merry-christmas-from-darlene",
+      "type": "video",
+      "title": "Merry Christmas from Darlene!",
+      "summary": "A Christmas greeting from Darlene.",
+      "date": "2024-12-21",
+      "topic": "Updates",
+      "youtube": "iLzeTroyBqg",
       "image": "",
       "alt": ""
     },
@@ -185,6 +371,28 @@
       "alt": "Dustan Stanley preaching on a stage"
     },
     {
+      "slug": "video-update-from-dustan-darlene",
+      "type": "video",
+      "title": "Video Update from Dustan & Darlene",
+      "summary": "How it feels to get ready to introduce our kids to the world.",
+      "date": "2024-09-21",
+      "topic": "Updates",
+      "youtube": "zGTWF5j9AJU",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "were-leaving-the-country",
+      "type": "text",
+      "title": "We’re Leaving the Country",
+      "summary": "The four of us are heading overseas together for the first time.",
+      "date": "2024-09-13",
+      "topic": "Updates",
+      "image": "assets/img/log/were-leaving-the-country.jpg",
+      "alt": "The Stanley family walking away through a field of tall grass",
+      "focus": "50% 40%"
+    },
+    {
       "slug": "better-background-music",
       "type": "text",
       "title": "You Need Better Background Music for Your Life",
@@ -194,6 +402,17 @@
       "image": "https://hastennations.com/wp-content/uploads/sites/2/2025/10/470887113_977811844160014_6078975515886238779_n-1-1.jpg",
       "alt": "Dustan Stanley",
       "focus": "50% 22%"
+    },
+    {
+      "slug": "ministry-impact-report",
+      "type": "text",
+      "title": "September Ministry Impact Report",
+      "summary": "A third kids' home, a finished building and new churches: September 2024.",
+      "date": "2024-09-07",
+      "topic": "Updates",
+      "image": "assets/img/log/ministry-impact-report.jpg",
+      "alt": "A hand pointing to a wall map covered in pins",
+      "focus": "50% 40%"
     },
     {
       "slug": "do-you-have-a-plan-for-your-spiritual-growth",
@@ -207,6 +426,50 @@
       "alt": ""
     },
     {
+      "slug": "update-from-dustan-darlene",
+      "type": "text",
+      "title": "Update from Dustan & Darlene",
+      "summary": "A thank-you during a hard month for our family, and news from Nepal.",
+      "date": "2024-07-09",
+      "topic": "Updates",
+      "image": "assets/img/log/update-from-dustan-darlene.jpg",
+      "alt": "Dustan and Darlene Stanley in a field, each holding one of their children",
+      "focus": "50% 25%"
+    },
+    {
+      "slug": "building-expansion-complete",
+      "type": "text",
+      "title": "Building Expansion Complete!",
+      "summary": "The new kitchen is finished, with two more rooms for a growing family.",
+      "date": "2024-05-28",
+      "topic": "Nepal",
+      "image": "assets/img/log/building-expansion-complete.jpg",
+      "alt": "A long yellow house with a red roof in Nepal",
+      "focus": "50% 50%"
+    },
+    {
+      "slug": "the-lord-is-our-supply",
+      "type": "text",
+      "title": "The Lord is our Supply!",
+      "summary": "How God provided for the ministry in the first months of 2024.",
+      "date": "2024-03-26",
+      "topic": "Updates",
+      "image": "assets/img/log/the-lord-is-our-supply.jpg",
+      "alt": "Dustan and Darlene Stanley standing in a field of tall grass",
+      "focus": "50% 25%"
+    },
+    {
+      "slug": "2024-vision-and-ministry-needs",
+      "type": "text",
+      "title": "2024 Vision and Ministry Needs",
+      "summary": "Three assignments for 2024, and what we need to complete them.",
+      "date": "2024-02-10",
+      "topic": "Updates",
+      "image": "assets/img/log/2024-vision-and-ministry-needs.jpg",
+      "alt": "A hand pointing to a wall map covered in pins",
+      "focus": "50% 40%"
+    },
+    {
       "slug": "how-to-find-gods-will-for-your-life-and-not-lose-it",
       "type": "video",
       "title": "How to Find God’s Will for Your Life and NOT Lose it!",
@@ -214,6 +477,50 @@
       "date": "2024-02-07",
       "topic": "Faith",
       "youtube": "cVhNxi--E4E",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "deliverance-demons-and-an-amazing-ministry-trip-to-nepal-the-rev-life-podcast-001",
+      "type": "video",
+      "title": "Deliverance, Demons, and an Amazing Ministry Trip to Nepal – The Rev Life Podcast #001",
+      "summary": "The first Rev Life Podcast: stories from a ministry trip to Nepal.",
+      "date": "2024-01-31",
+      "topic": "Nepal",
+      "youtube": "kYwcFHsWhHU",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "the-confirmed-word",
+      "type": "text",
+      "title": "The Confirmed Word!",
+      "summary": "A word for a church in Nepal, and what the pastor showed us afterward.",
+      "date": "2024-01-28",
+      "topic": "Nepal",
+      "image": "assets/img/log/the-confirmed-word.jpg",
+      "alt": "A single tall flame against a dark background",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "a-move-of-god-prophetic-words-over-our-children-and-a-new-kitchen",
+      "type": "text",
+      "title": "A Move of God, Prophetic Words over Our Children and a New Kitchen",
+      "summary": "A revival service, prayer over the children and a new kitchen for a host family.",
+      "date": "2024-01-19",
+      "topic": "Nepal",
+      "image": "assets/img/log/a-move-of-god-prophetic-words-over-our-c.jpg",
+      "alt": "A full church service in Nepal, seen from behind two men praying",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "dustan-is-heading-south-asia-january-2024",
+      "type": "video",
+      "title": "Dustan Is Heading South Asia: January 2024",
+      "summary": "Darlene asks for prayer as Dustan heads to South Asia in January 2024.",
+      "date": "2024-01-09",
+      "topic": "The nations",
+      "youtube": "cSh7EkoR0y0",
       "image": "",
       "alt": ""
     },
@@ -227,6 +534,28 @@
       "youtube": "DBA5rm3yCs4",
       "image": "",
       "alt": ""
+    },
+    {
+      "slug": "thank-you-for-2023",
+      "type": "video",
+      "title": "Thank you for 2023",
+      "summary": "Terima kasih: a thank-you for every prayer and gift in 2023.",
+      "date": "2023-12-31",
+      "topic": "Updates",
+      "youtube": "5v6qz-fi4WU",
+      "image": "",
+      "alt": ""
+    },
+    {
+      "slug": "celebrate-souls",
+      "type": "text",
+      "title": "Celebrate Souls!",
+      "summary": "Pictures from Christmas outreach in South Asia, and why heaven is celebrating.",
+      "date": "2023-12-30",
+      "topic": "The nations",
+      "image": "assets/img/log/celebrate-souls.jpg",
+      "alt": "People sitting on a hillside with blue mountains behind them",
+      "focus": "50% 50%"
     },
     {
       "slug": "why-god-became-a-man-jesus",
@@ -249,6 +578,28 @@
       "youtube": "isfLiT5iu6c",
       "image": "",
       "alt": ""
+    },
+    {
+      "slug": "wow-an-update-on-our-christmas-outreach",
+      "type": "text",
+      "title": "Wow! An Update on our Christmas Outreach!",
+      "summary": "A quick thank-you and an update on the 2023 Christmas outreach.",
+      "date": "2023-12-19",
+      "topic": "Nepal",
+      "image": "assets/img/log/wow-an-update-on-our-christmas-outreach.jpg",
+      "alt": "Prayer flags and red flowers in front of a snow-covered mountain",
+      "focus": "50% 40%"
+    },
+    {
+      "slug": "why-christmas-is-such-a-good-time-to-share-the-love-of-jesus",
+      "type": "text",
+      "title": "Why Christmas is Such a Good Time to Share the Love of Jesus.",
+      "summary": "Many people have never heard the Gospel, but most have heard of Christmas.",
+      "date": "2023-11-28",
+      "topic": "The nations",
+      "image": "assets/img/log/why-christmas-is-such-a-good-time-to-sha.jpg",
+      "alt": "A small wooden cross marked Grace hanging on a Christmas tree",
+      "focus": "60% 40%"
     },
     {
       "slug": "15-years",
