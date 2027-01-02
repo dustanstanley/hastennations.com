@@ -154,6 +154,59 @@
 }
 .vision-loop__center span { font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
 .vision-loop__orbit { display: none; }
+/* On narrow screens retain the actual clockwise graphic, followed by
+   the complete readable ordered cards. Its labels are an accessible
+   visual duplicate, so screen readers use the semantic text instead. */
+.vision-loop__mobile-map {
+  display: block;
+  justify-self: center;
+  width: min(100%, 27rem);
+  height: auto;
+  color: var(--sand);
+  margin-bottom: var(--space-2);
+}
+.vision-loop__mobile-arrows {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.vision-loop__mobile-stage circle { fill: var(--paper); stroke: var(--sand); stroke-width: 2; }
+.vision-loop__mobile-stage text {
+  fill: var(--ink);
+  font-family: var(--font-text);
+  font-size: 13.8px;
+  font-weight: 800;
+}
+.vision-loop__mobile-stage .vision-loop__mobile-number { fill: var(--brown); font-size: 12.5px; }
+.vision-loop__mobile-center circle { fill: var(--ink); stroke: var(--sand); stroke-width: 1.7; }
+.vision-loop__mobile-center .vision-loop__mobile-center-ring { fill: none; stroke-width: 1; }
+.vision-loop__mobile-center text {
+  fill: var(--paper);
+  font-family: var(--font-text);
+  font-size: 12.7px;
+  font-weight: 650;
+}
+.vision-loop__mobile-center .vision-loop__mobile-jesus {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 400;
+}
+@media (max-width: 57.99rem) {
+  .vision-loop__center {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 .vision-loop__stages { display: grid; gap: 1.5rem; }
 .vision-loop__stage {
   position: relative;
@@ -200,6 +253,7 @@
 .vision-loop__stage ul { padding-left: 1.15em; margin-block: 0.4rem; font-weight: 750; }
 @media (min-width: 58rem) {
   .vision-loop__diagram { display: block; }
+  .vision-loop__mobile-map { display: none; }
   .vision-loop__center {
     position: absolute;
     left: 50%;

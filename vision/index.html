@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="../assets/css/components.css?v=5">
   <link rel="stylesheet" href="../assets/css/pages.css?v=10">
   <link rel="stylesheet" href="../assets/css/motion.css">
-  <link rel="stylesheet" href="../assets/css/vision.css?v=2">
+  <link rel="stylesheet" href="../assets/css/vision.css?v=3">
   <script src="../assets/js/site.js?v=3" defer></script>
   <!-- Planning Center: opens forms and giving in a pop-up -->
   <script src="https://js.churchcenter.com/modal/v1" defer></script>
@@ -152,6 +152,54 @@
         <figure class="vision-loop" aria-labelledby="vision-loop-title">
           <figcaption id="vision-loop-title" class="vision-loop__heading">The Hasten Nations multiplication model</figcaption>
           <div class="vision-loop__diagram">
+            <!-- The compact visual is decorative for assistive technology: the
+                 center and ordered stage text below carry the same information. -->
+            <svg class="vision-loop__mobile-map" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+              <defs>
+                <marker id="vision-loop-mobile-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+                  <path d="M1 1 9 5 1 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </marker>
+              </defs>
+              <g class="vision-loop__mobile-arrows" marker-end="url(#vision-loop-mobile-arrow)">
+                <path d="M207 50 Q270 50 270 108"/>
+                <path d="M270 208 Q270 270 212 270"/>
+                <path d="M113 270 Q50 270 50 212"/>
+                <path d="M50 113 Q50 50 108 50"/>
+              </g>
+              <g class="vision-loop__mobile-stage" text-anchor="middle">
+                <circle cx="160" cy="50" r="46"/>
+                <text class="vision-loop__mobile-number" x="160" y="25">01</text>
+                <text x="160" y="43">WIN</text>
+                <text x="160" y="59">DISCIPLE</text>
+                <text x="160" y="75">PLANT</text>
+              </g>
+              <g class="vision-loop__mobile-stage" text-anchor="middle">
+                <circle cx="270" cy="160" r="46"/>
+                <text class="vision-loop__mobile-number" x="270" y="142">02</text>
+                <text x="270" y="160">GATHER</text>
+                <text x="270" y="176">GROW</text>
+              </g>
+              <g class="vision-loop__mobile-stage" text-anchor="middle">
+                <circle cx="160" cy="270" r="46"/>
+                <text class="vision-loop__mobile-number" x="160" y="252">03</text>
+                <text x="160" y="270">ESTABLISH</text>
+                <text x="160" y="286">EXPAND</text>
+              </g>
+              <g class="vision-loop__mobile-stage" text-anchor="middle">
+                <circle cx="50" cy="160" r="46"/>
+                <text class="vision-loop__mobile-number" x="50" y="142">04</text>
+                <text x="50" y="160">SEND</text>
+                <text x="50" y="176">REPEAT</text>
+              </g>
+              <g class="vision-loop__mobile-center" text-anchor="middle">
+                <circle class="vision-loop__mobile-center-ring" cx="160" cy="160" r="57"/>
+                <circle cx="160" cy="160" r="52"/>
+                <text class="vision-loop__mobile-jesus" x="160" y="148">JESUS</text>
+                <text x="160" y="167">His presence</text>
+                <text x="160" y="181">His Word</text>
+                <text x="160" y="195">His mission</text>
+              </g>
+            </svg>
             <div class="vision-loop__center">
               <strong>JESUS</strong>
               <span>His presence<br>His Word<br>His mission</span>
