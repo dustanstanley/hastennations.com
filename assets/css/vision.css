@@ -278,9 +278,9 @@
     gap: 1.35rem;
     align-items: center;
   }
-  .vision-loop__stage--plant { grid-area: 1 / 2; }
-  .vision-loop__stage--gather { grid-area: 2 / 3; }
-  .vision-loop__stage--expand { grid-area: 3 / 2; }
+  .vision-loop__stage--launch { grid-area: 1 / 2; }
+  .vision-loop__stage--plant { grid-area: 2 / 3; }
+  .vision-loop__stage--gather { grid-area: 3 / 2; }
   .vision-loop__stage--send { grid-area: 2 / 1; }
   .vision-loop__stage:not(:last-child)::after { display: none; }
 }
