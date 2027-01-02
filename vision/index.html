@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="../assets/css/components.css?v=5">
   <link rel="stylesheet" href="../assets/css/pages.css?v=10">
   <link rel="stylesheet" href="../assets/css/motion.css">
-  <link rel="stylesheet" href="../assets/css/vision.css?v=5">
+  <link rel="stylesheet" href="../assets/css/vision.css?v=6">
   <script src="../assets/js/site.js?v=3" defer></script>
   <!-- Planning Center: opens forms and giving in a pop-up -->
   <script src="https://js.churchcenter.com/modal/v1" defer></script>
@@ -66,7 +66,7 @@
         <div class="vision-symbol__layout">
           <figure class="vision-symbol__figure">
             <!-- Original standalone Hasten Nations brandmark geometry, with separate explanatory callouts. -->
-            <svg class="vision-symbol__art" width="620" height="512" viewBox="0 0 620 512" role="img" aria-label="The Hasten Nations circle encloses the central cross and two outward roads; callout one points to the cross and callout two points to the road toward the world." focusable="false">
+            <svg class="vision-symbol__art" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Hasten Nations logo: a brown arrow follows the left road inward and upward toward the central cross; a green arrow follows the right road outward toward the nations." focusable="false">
               <g fill="none" stroke="#111111" stroke-linecap="butt" stroke-linejoin="round">
                 <circle cx="256" cy="256" r="219" stroke-width="30"/>
                 <path d="M256 111V281" stroke-width="38"/>
@@ -74,27 +74,26 @@
                 <path d="M256 276C222 294 188 327 147 375" stroke-width="38"/>
                 <path d="M256 276C290 294 324 327 365 375" stroke-width="38"/>
               </g>
-              <g class="vision-symbol__leader vision-symbol__leader--jesus" aria-hidden="true">
-                <path d="M353 174 H398 L480 114 H538" fill="none"/>
-                <circle cx="353" cy="174" r="5"/>
-                <circle cx="566" cy="114" r="28"/>
-                <text x="566" y="114" dy=".34em">1</text>
+              <!-- Directional annotations follow the roads without touching the original mark. -->
+              <g class="vision-symbol__road vision-symbol__road--jesus" aria-hidden="true">
+                <path d="M118 336 Q154 286 211 251 M185 253 L211 251 L197 273"/>
               </g>
-              <g class="vision-symbol__leader vision-symbol__leader--nations" aria-hidden="true">
-                <path d="M390 391 L480 426 H538" fill="none"/>
-                <circle cx="390" cy="391" r="5"/>
-                <circle cx="566" cy="426" r="28"/>
-                <text x="566" y="426" dy=".34em">2</text>
+              <g class="vision-symbol__road vision-symbol__road--nations" aria-hidden="true">
+                <path d="M301 251 Q358 286 394 336 M371 325 L394 336 L391 311"/>
               </g>
             </svg>
+            <figcaption class="vision-symbol__directions" aria-hidden="true">
+              <span class="vision-symbol__direction vision-symbol__direction--jesus"><span>↗</span> TO JESUS</span>
+              <span class="vision-symbol__direction vision-symbol__direction--nations"><span>↘</span> TO THE NATIONS</span>
+            </figcaption>
           </figure>
           <div class="vision-symbol__notes">
             <article class="vision-symbol__note vision-symbol__note--jesus">
-              <span class="vision-symbol__number" aria-hidden="true">1</span>
+              <span class="vision-symbol__number" aria-hidden="true">↗</span>
               <div><h3>Hasten to Jesus</h3><p>The road to the cross represents our call to hasten to Jesus, personally through our daily walk with God and together through the local church.</p></div>
             </article>
             <article class="vision-symbol__note vision-symbol__note--nations">
-              <span class="vision-symbol__number" aria-hidden="true">2</span>
+              <span class="vision-symbol__number" aria-hidden="true">↘</span>
               <div><h3>Hasten to the Nations</h3><p>The road to the world He died for represents our call to hasten to the nations through our personal witness and our three distinct outreach programs: <strong>Serve the Suffering, Save My Babies, and Luke Ten.</strong></p></div>
             </article>
           </div>

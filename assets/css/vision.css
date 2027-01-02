@@ -340,12 +340,31 @@ body:has(.vision) .signoff { padding-block: var(--space-3) var(--space-4); }
   margin-top: var(--space-3);
 }
 .vision-symbol__figure { min-width: 0; margin: 0; }
-.vision-symbol__art { display: block; width: min(100%, 30rem); height: auto; margin-inline: auto; }
-.vision-symbol__leader { color: var(--brown); }
-.vision-symbol__leader--nations { color: var(--green); }
-.vision-symbol__leader path { stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-.vision-symbol__leader circle { fill: currentColor; }
-.vision-symbol__leader text { fill: var(--paper); font-family: var(--font-text); font-size: 30px; font-weight: 800; text-anchor: middle; }
+.vision-symbol__art { display: block; width: min(100%, 28rem); height: auto; margin-inline: auto; }
+.vision-symbol__road { fill: none; stroke: var(--brown); stroke-width: 10; stroke-linecap: round; stroke-linejoin: round; }
+.vision-symbol__road--nations { stroke: var(--green); }
+.vision-symbol__directions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.5rem;
+  width: min(100%, 28rem);
+  margin: 0.5rem auto 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgb(20 18 16 / 25%);
+}
+.vision-symbol__direction {
+  display: grid;
+  justify-items: center;
+  gap: 0.3rem;
+  color: var(--brown);
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  letter-spacing: 0.035em;
+}
+.vision-symbol__direction span { font-size: 1.65rem; line-height: 1; }
+.vision-symbol__direction--nations { color: var(--green); }
 .vision-symbol__notes { display: grid; gap: 0; min-width: 0; }
 .vision-symbol__note {
   display: grid;
