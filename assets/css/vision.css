@@ -328,3 +328,47 @@ body:has(.vision) .signoff { padding-block: var(--space-3) var(--space-4); }
   .vision-program { min-height: 23.5rem; }
   .vision-hero h1 { font-size: clamp(2.8rem, 4.4vw, 4.75rem); }
 }
+
+/* An explanation of the original brandmark, not a replacement logo. */
+.vision-symbol { background: var(--paper); }
+.vision-symbol > .wrap { padding-bottom: var(--space-4); border-bottom: 1px solid rgb(20 18 16 / 25%); }
+.vision-symbol h2 { font-size: clamp(1.75rem, 1.05rem + 2.85vw, 3.65rem); line-height: 1.08; }
+.vision-symbol__layout {
+  display: grid;
+  gap: var(--space-3) var(--space-5);
+  align-items: center;
+  margin-top: var(--space-3);
+}
+.vision-symbol__figure { min-width: 0; margin: 0; }
+.vision-symbol__art { display: block; width: min(100%, 30rem); height: auto; margin-inline: auto; }
+.vision-symbol__leader { color: var(--brown); }
+.vision-symbol__leader--nations { color: var(--green); }
+.vision-symbol__leader path { stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.vision-symbol__leader circle { fill: currentColor; }
+.vision-symbol__leader text { fill: var(--paper); font-family: var(--font-text); font-size: 30px; font-weight: 800; text-anchor: middle; }
+.vision-symbol__notes { display: grid; gap: 0; min-width: 0; }
+.vision-symbol__note {
+  display: grid;
+  grid-template-columns: 2.35rem minmax(0,1fr);
+  gap: 0.85rem;
+  align-items: start;
+  padding-block: 1.2rem;
+  border-top: 1px solid rgb(20 18 16 / 25%);
+}
+.vision-symbol__number {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--brown);
+  color: var(--paper);
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+.vision-symbol__note--nations .vision-symbol__number { background: var(--green); }
+.vision-symbol__note h3 { font-size: clamp(1.15rem, 1.03rem + 0.6vw, 1.65rem); line-height: 1.2; margin-bottom: 0.5rem; }
+.vision-symbol__note p { line-height: 1.6; max-width: 46ch; }
+@media (min-width: 50rem) {
+  .vision-symbol__layout { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
+  .vision-symbol__note:first-child { border-top: 0; }
+}
